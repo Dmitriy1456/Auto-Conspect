@@ -1,0 +1,283 @@
+{
+  "version": "1.2.0",
+  "attempt": 11,
+  "resolved_from": [
+    "USER_SETTINGS.default.txt",
+    "rules_lock.json"
+  ],
+  "settings": {
+    "HUMANIZE_LEVEL": {
+      "value": "0.6",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "BASE_SEED": {
+      "value": "20260404",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "BOCHKAS_STROKE_PT": {
+      "value": "1.42",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_MAIN_PT": {
+      "value": "1.42",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_AUX_PT": {
+      "value": "1.06",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_BOLD_PT": {
+      "value": "1.60",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_MIN_PT": {
+      "value": "1.28",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_AUX_MIN_PT": {
+      "value": "0.90",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_PRINT_MIN_PT": {
+      "value": "0.90",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "SCALE": {
+      "value": "8.0",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "CANVAS_W": {
+      "value": "2800",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_MIN_PX": {
+      "value": "10",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_AUX_MIN_PX": {
+      "value": "7",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_MAIN_PX": {
+      "value": "11",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_AUX_PX": {
+      "value": "8",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "STROKE_BOLD_PX": {
+      "value": "12",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "PRESSURE_START_BOOST": {
+      "value": "0.055",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "PRESSURE_END_TAPER": {
+      "value": "0.10",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "PRESSURE_SLOW_MOD": {
+      "value": "0.035",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "FORMULA_BAR_WIDTH_PT": {
+      "value": "1.42",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "DIAGRAM_LABEL_MIN_PT": {
+      "value": "24.0",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "DIAGRAM_TICK_MIN_PT": {
+      "value": "20.0",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    },
+    "DIAGRAM_SUB_MIN_PT": {
+      "value": "18.0",
+      "source": "Conspect_SETTINGS/USER_SETTINGS.default.txt"
+    }
+  },
+  "locked_sections": {
+    "page": {
+      "value": {
+        "width_twips": 8220,
+        "height_twips": 11460,
+        "width_pt": 411.0,
+        "height_pt": 573.0,
+        "pgMar": {
+          "left": 850,
+          "right": 283,
+          "top": 567,
+          "bottom": 0
+        },
+        "usable_width_twips": 7087,
+        "usable_width_pt": 354.35,
+        "left_margin_floor_pt": 42.5,
+        "bottom_margin_min_mm": 4.0,
+        "top_margin_pt": 28.35
+      },
+      "source": "rules_lock.json#page"
+    },
+    "typography": {
+      "value": {
+        "font_family": "BOCHKAS",
+        "pdf_font_substr": "MyFont",
+        "text_color_hex": "000000",
+        "ink_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "sz_base": 68,
+        "sz_min": 66,
+        "sz_max": 70,
+        "sz_sub": 68,
+        "sz_sup": 68,
+        "sz_spacer": 4,
+        "bochkas_stroke_pt": 1.42,
+        "bochkas_y_mid_pt": 10.1,
+        "font_main_pt": 34,
+        "font_sub_pt": 24,
+        "cyrillic_w_scale": 97,
+        "cyrillic_spacing_twips": -20,
+        "latin_w_scale": 104,
+        "latin_spacing_twips": 27,
+        "caps_abbr_w_scale": 100,
+        "caps_abbr_spacing_twips": 8,
+        "punct_w_scale": 100,
+        "punct_spacing_twips": 15,
+        "sub_spacing_twips": -12
+      },
+      "source": "rules_lock.json#typography"
+    },
+    "images": {
+      "value": {
+        "scale": 8.0,
+        "canvas_w": 2800,
+        "insert_width_inches": 4.861,
+        "insert_width_pt": 350.0,
+        "stroke_min_px": 10,
+        "stroke_aux_min_px": 7,
+        "stroke_main_px": 11,
+        "stroke_aux_px": 8,
+        "stroke_bold_px": 12,
+        "stroke_min_pt": 1.28,
+        "stroke_aux_min_pt": 0.9,
+        "stroke_main_pt": 1.42,
+        "stroke_aux_pt": 1.06,
+        "stroke_bold_pt": 1.6,
+        "canvas_margin_px": 28,
+        "font_title_px": 240,
+        "font_main_px": 232,
+        "font_label_px": 232,
+        "font_sub_px": 184,
+        "font_sub_lbl_px": 180,
+        "wide_aspect_threshold": 2.5,
+        "diagram_label_min_pt": 24.0,
+        "diagram_tick_min_pt": 20.0,
+        "diagram_sub_min_pt": 18.0
+      },
+      "source": "rules_lock.json#images"
+    },
+    "qa": {
+      "value": {
+        "fill_ratio_min": 0.85,
+        "min_lines_per_page": 5,
+        "max_punct_gap_ratio": 0.35,
+        "formula_scale_tol_pct": 5.0,
+        "baseline_std_pt_range": [
+          0.2,
+          1.0
+        ],
+        "space_gap_cv_pct_range": [
+          8.0,
+          25.0
+        ],
+        "stroke_cv_pct_range": [
+          5.0,
+          15.0
+        ],
+        "straightness_dev_pt_range": [
+          0.2,
+          1.5
+        ],
+        "dash_cv_pct_range": [
+          10.0,
+          25.0
+        ],
+        "hatch_step_cv_pct_range": [
+          8.0,
+          20.0
+        ],
+        "hatch_angle_spread_deg_range": [
+          2.0,
+          5.5
+        ],
+        "spring_pitch_cv_pct_range": [
+          8.0,
+          15.0
+        ],
+        "pdf_scale_parity_tol_frac": 0.15,
+        "stroke_print_min_pt": 0.9,
+        "stroke_aux_min_mult": 0.6,
+        "stroke_aux_max_mult": 0.85,
+        "stroke_main_max_mult": 1.2,
+        "stroke_bold_max_mult": 1.25,
+        "diagram_curve_max_dev_pt": 1.0,
+        "line_vertical_overlap_max_pt": 10.5,
+        "max_geom_text_overlap_px": 18,
+        "strike_max_stroke_mult": 1.3,
+        "max_boxes_per_section": 1,
+        "uline_per_conspect_range": [
+          3,
+          5
+        ],
+        "strikes_per_page_max": 1,
+        "left_drift_min_para_lines": 3,
+        "left_drift_std_mm_range": [
+          0.4,
+          1.5
+        ],
+        "left_drift_min_span_mm": 1.0,
+        "left_drift_min_para_frac": 0.7,
+        "left_drift_fill_delta_max": 0.02,
+        "left_drift_gap_ratio_max": 1.3,
+        "raw_tokens": [
+          "{",
+          "}",
+          "^",
+          "_",
+          "sqrt",
+          "frac",
+          "expr",
+          "uline",
+          "strike",
+          "box",
+          "sym:"
+        ]
+      },
+      "source": "rules_lock.json#qa"
+    },
+    "left_drift": {
+      "value": {
+        "enabled": true,
+        "mu_range_mm": [
+          0.3,
+          2.5
+        ],
+        "max_offset_mm": 4.5,
+        "neighbor_delta_max_mm": 2.0,
+        "page_range_max_mm": 6.0,
+        "right_safety_mm": 1.5,
+        "reversion_k": 0.35,
+        "sigma_mm": 0.7,
+        "white_mm": 0.2,
+        "max_iterations": 3
+      },
+      "source": "rules_lock.json#left_drift"
+    }
+  }
+}

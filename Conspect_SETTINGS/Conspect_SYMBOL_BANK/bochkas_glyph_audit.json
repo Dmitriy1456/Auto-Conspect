@@ -1,0 +1,1435 @@
+{
+  "total_glyphs": 238,
+  "characters": {
+    "U+0020": {
+      "char": " ",
+      "ord": 32,
+      "name": "space"
+    },
+    "U+0021": {
+      "char": "!",
+      "ord": 33,
+      "name": "exclam"
+    },
+    "U+0022": {
+      "char": "\"",
+      "ord": 34,
+      "name": "quotedbl"
+    },
+    "U+0023": {
+      "char": "#",
+      "ord": 35,
+      "name": "numbersign"
+    },
+    "U+0024": {
+      "char": "$",
+      "ord": 36,
+      "name": "dollar"
+    },
+    "U+0025": {
+      "char": "%",
+      "ord": 37,
+      "name": "percent"
+    },
+    "U+0027": {
+      "char": "'",
+      "ord": 39,
+      "name": "quotesingle"
+    },
+    "U+0028": {
+      "char": "(",
+      "ord": 40,
+      "name": "parenleft"
+    },
+    "U+0029": {
+      "char": ")",
+      "ord": 41,
+      "name": "parenright"
+    },
+    "U+002A": {
+      "char": "*",
+      "ord": 42,
+      "name": "asterisk"
+    },
+    "U+002B": {
+      "char": "+",
+      "ord": 43,
+      "name": "plus"
+    },
+    "U+002C": {
+      "char": ",",
+      "ord": 44,
+      "name": "comma"
+    },
+    "U+002D": {
+      "char": "-",
+      "ord": 45,
+      "name": "hyphen"
+    },
+    "U+002E": {
+      "char": ".",
+      "ord": 46,
+      "name": "period"
+    },
+    "U+002F": {
+      "char": "/",
+      "ord": 47,
+      "name": "slash"
+    },
+    "U+0030": {
+      "char": "0",
+      "ord": 48,
+      "name": "zero"
+    },
+    "U+0031": {
+      "char": "1",
+      "ord": 49,
+      "name": "one"
+    },
+    "U+0032": {
+      "char": "2",
+      "ord": 50,
+      "name": "two"
+    },
+    "U+0033": {
+      "char": "3",
+      "ord": 51,
+      "name": "three"
+    },
+    "U+0034": {
+      "char": "4",
+      "ord": 52,
+      "name": "four"
+    },
+    "U+0035": {
+      "char": "5",
+      "ord": 53,
+      "name": "five"
+    },
+    "U+0036": {
+      "char": "6",
+      "ord": 54,
+      "name": "six"
+    },
+    "U+0037": {
+      "char": "7",
+      "ord": 55,
+      "name": "seven"
+    },
+    "U+0038": {
+      "char": "8",
+      "ord": 56,
+      "name": "eight"
+    },
+    "U+0039": {
+      "char": "9",
+      "ord": 57,
+      "name": "nine"
+    },
+    "U+003A": {
+      "char": ":",
+      "ord": 58,
+      "name": "colon"
+    },
+    "U+003B": {
+      "char": ";",
+      "ord": 59,
+      "name": "semicolon"
+    },
+    "U+003C": {
+      "char": "<",
+      "ord": 60,
+      "name": "less"
+    },
+    "U+003D": {
+      "char": "=",
+      "ord": 61,
+      "name": "equal"
+    },
+    "U+003E": {
+      "char": ">",
+      "ord": 62,
+      "name": "greater"
+    },
+    "U+003F": {
+      "char": "?",
+      "ord": 63,
+      "name": "question"
+    },
+    "U+0040": {
+      "char": "@",
+      "ord": 64,
+      "name": "at"
+    },
+    "U+0041": {
+      "char": "A",
+      "ord": 65,
+      "name": "A"
+    },
+    "U+0042": {
+      "char": "B",
+      "ord": 66,
+      "name": "B"
+    },
+    "U+0043": {
+      "char": "C",
+      "ord": 67,
+      "name": "C"
+    },
+    "U+0044": {
+      "char": "D",
+      "ord": 68,
+      "name": "D"
+    },
+    "U+0045": {
+      "char": "E",
+      "ord": 69,
+      "name": "E"
+    },
+    "U+0046": {
+      "char": "F",
+      "ord": 70,
+      "name": "F"
+    },
+    "U+0047": {
+      "char": "G",
+      "ord": 71,
+      "name": "G"
+    },
+    "U+0048": {
+      "char": "H",
+      "ord": 72,
+      "name": "H"
+    },
+    "U+0049": {
+      "char": "I",
+      "ord": 73,
+      "name": "I"
+    },
+    "U+004A": {
+      "char": "J",
+      "ord": 74,
+      "name": "J"
+    },
+    "U+004B": {
+      "char": "K",
+      "ord": 75,
+      "name": "K"
+    },
+    "U+004C": {
+      "char": "L",
+      "ord": 76,
+      "name": "L"
+    },
+    "U+004D": {
+      "char": "M",
+      "ord": 77,
+      "name": "M"
+    },
+    "U+004E": {
+      "char": "N",
+      "ord": 78,
+      "name": "N"
+    },
+    "U+004F": {
+      "char": "O",
+      "ord": 79,
+      "name": "O"
+    },
+    "U+0050": {
+      "char": "P",
+      "ord": 80,
+      "name": "P"
+    },
+    "U+0051": {
+      "char": "Q",
+      "ord": 81,
+      "name": "Q"
+    },
+    "U+0052": {
+      "char": "R",
+      "ord": 82,
+      "name": "R"
+    },
+    "U+0053": {
+      "char": "S",
+      "ord": 83,
+      "name": "S"
+    },
+    "U+0054": {
+      "char": "T",
+      "ord": 84,
+      "name": "T"
+    },
+    "U+0055": {
+      "char": "U",
+      "ord": 85,
+      "name": "U"
+    },
+    "U+0056": {
+      "char": "V",
+      "ord": 86,
+      "name": "V"
+    },
+    "U+0057": {
+      "char": "W",
+      "ord": 87,
+      "name": "W"
+    },
+    "U+0058": {
+      "char": "X",
+      "ord": 88,
+      "name": "X"
+    },
+    "U+0059": {
+      "char": "Y",
+      "ord": 89,
+      "name": "Y"
+    },
+    "U+005A": {
+      "char": "Z",
+      "ord": 90,
+      "name": "Z"
+    },
+    "U+005B": {
+      "char": "[",
+      "ord": 91,
+      "name": "bracketleft"
+    },
+    "U+005D": {
+      "char": "]",
+      "ord": 93,
+      "name": "bracketright"
+    },
+    "U+005E": {
+      "char": "^",
+      "ord": 94,
+      "name": "asciicircum"
+    },
+    "U+005F": {
+      "char": "_",
+      "ord": 95,
+      "name": "underscore"
+    },
+    "U+0060": {
+      "char": "`",
+      "ord": 96,
+      "name": "grave"
+    },
+    "U+0061": {
+      "char": "a",
+      "ord": 97,
+      "name": "a"
+    },
+    "U+0062": {
+      "char": "b",
+      "ord": 98,
+      "name": "b"
+    },
+    "U+0063": {
+      "char": "c",
+      "ord": 99,
+      "name": "c"
+    },
+    "U+0064": {
+      "char": "d",
+      "ord": 100,
+      "name": "d"
+    },
+    "U+0065": {
+      "char": "e",
+      "ord": 101,
+      "name": "e"
+    },
+    "U+0066": {
+      "char": "f",
+      "ord": 102,
+      "name": "f"
+    },
+    "U+0067": {
+      "char": "g",
+      "ord": 103,
+      "name": "g"
+    },
+    "U+0068": {
+      "char": "h",
+      "ord": 104,
+      "name": "h"
+    },
+    "U+0069": {
+      "char": "i",
+      "ord": 105,
+      "name": "i"
+    },
+    "U+006A": {
+      "char": "j",
+      "ord": 106,
+      "name": "j"
+    },
+    "U+006B": {
+      "char": "k",
+      "ord": 107,
+      "name": "k"
+    },
+    "U+006C": {
+      "char": "l",
+      "ord": 108,
+      "name": "l"
+    },
+    "U+006D": {
+      "char": "m",
+      "ord": 109,
+      "name": "m"
+    },
+    "U+006E": {
+      "char": "n",
+      "ord": 110,
+      "name": "n"
+    },
+    "U+006F": {
+      "char": "o",
+      "ord": 111,
+      "name": "o"
+    },
+    "U+0070": {
+      "char": "p",
+      "ord": 112,
+      "name": "p"
+    },
+    "U+0071": {
+      "char": "q",
+      "ord": 113,
+      "name": "q"
+    },
+    "U+0072": {
+      "char": "r",
+      "ord": 114,
+      "name": "r"
+    },
+    "U+0073": {
+      "char": "s",
+      "ord": 115,
+      "name": "s"
+    },
+    "U+0074": {
+      "char": "t",
+      "ord": 116,
+      "name": "t"
+    },
+    "U+0075": {
+      "char": "u",
+      "ord": 117,
+      "name": "u"
+    },
+    "U+0076": {
+      "char": "v",
+      "ord": 118,
+      "name": "v"
+    },
+    "U+0077": {
+      "char": "w",
+      "ord": 119,
+      "name": "w"
+    },
+    "U+0078": {
+      "char": "x",
+      "ord": 120,
+      "name": "x"
+    },
+    "U+0079": {
+      "char": "y",
+      "ord": 121,
+      "name": "y"
+    },
+    "U+007A": {
+      "char": "z",
+      "ord": 122,
+      "name": "z"
+    },
+    "U+007B": {
+      "char": "{",
+      "ord": 123,
+      "name": "braceleft"
+    },
+    "U+007C": {
+      "char": "|",
+      "ord": 124,
+      "name": "bar"
+    },
+    "U+007D": {
+      "char": "}",
+      "ord": 125,
+      "name": "braceright"
+    },
+    "U+007E": {
+      "char": "~",
+      "ord": 126,
+      "name": "asciitilde"
+    },
+    "U+00A1": {
+      "char": "¡",
+      "ord": 161,
+      "name": "exclamdown"
+    },
+    "U+00A2": {
+      "char": "¢",
+      "ord": 162,
+      "name": "cent"
+    },
+    "U+00A3": {
+      "char": "£",
+      "ord": 163,
+      "name": "sterling"
+    },
+    "U+00A5": {
+      "char": "¥",
+      "ord": 165,
+      "name": "yen"
+    },
+    "U+00A7": {
+      "char": "§",
+      "ord": 167,
+      "name": "section"
+    },
+    "U+00A9": {
+      "char": "©",
+      "ord": 169,
+      "name": "copyright"
+    },
+    "U+00AB": {
+      "char": "«",
+      "ord": 171,
+      "name": "guillemotleft"
+    },
+    "U+00AE": {
+      "char": "®",
+      "ord": 174,
+      "name": "registered"
+    },
+    "U+00B0": {
+      "char": "°",
+      "ord": 176,
+      "name": "degree"
+    },
+    "U+00B1": {
+      "char": "±",
+      "ord": 177,
+      "name": "plusminus"
+    },
+    "U+00B2": {
+      "char": "²",
+      "ord": 178,
+      "name": "uni00B2"
+    },
+    "U+00B3": {
+      "char": "³",
+      "ord": 179,
+      "name": "uni00B3"
+    },
+    "U+00B5": {
+      "char": "µ",
+      "ord": 181,
+      "name": "mu"
+    },
+    "U+00B7": {
+      "char": "·",
+      "ord": 183,
+      "name": "periodcentered"
+    },
+    "U+00B9": {
+      "char": "¹",
+      "ord": 185,
+      "name": "uni00B9"
+    },
+    "U+00BB": {
+      "char": "»",
+      "ord": 187,
+      "name": "guillemotright"
+    },
+    "U+00BF": {
+      "char": "¿",
+      "ord": 191,
+      "name": "questiondown"
+    },
+    "U+00D7": {
+      "char": "×",
+      "ord": 215,
+      "name": "multiply"
+    },
+    "U+00F7": {
+      "char": "÷",
+      "ord": 247,
+      "name": "divide"
+    },
+    "U+0192": {
+      "char": "ƒ",
+      "ord": 402,
+      "name": "florin"
+    },
+    "U+0394": {
+      "char": "Δ",
+      "ord": 916,
+      "name": "uni0394"
+    },
+    "U+03A9": {
+      "char": "Ω",
+      "ord": 937,
+      "name": "uni03A9"
+    },
+    "U+03B1": {
+      "char": "α",
+      "ord": 945,
+      "name": "alpha"
+    },
+    "U+03B2": {
+      "char": "β",
+      "ord": 946,
+      "name": "beta"
+    },
+    "U+03B3": {
+      "char": "γ",
+      "ord": 947,
+      "name": "gamma"
+    },
+    "U+03B4": {
+      "char": "δ",
+      "ord": 948,
+      "name": "delta"
+    },
+    "U+03B6": {
+      "char": "ζ",
+      "ord": 950,
+      "name": "zeta"
+    },
+    "U+03B7": {
+      "char": "η",
+      "ord": 951,
+      "name": "eta"
+    },
+    "U+03B8": {
+      "char": "θ",
+      "ord": 952,
+      "name": "theta"
+    },
+    "U+03BB": {
+      "char": "λ",
+      "ord": 955,
+      "name": "lambda"
+    },
+    "U+03BD": {
+      "char": "ν",
+      "ord": 957,
+      "name": "nu"
+    },
+    "U+03C0": {
+      "char": "π",
+      "ord": 960,
+      "name": "pi"
+    },
+    "U+03C1": {
+      "char": "ρ",
+      "ord": 961,
+      "name": "rho"
+    },
+    "U+03C3": {
+      "char": "σ",
+      "ord": 963,
+      "name": "sigma"
+    },
+    "U+03C4": {
+      "char": "τ",
+      "ord": 964,
+      "name": "tau"
+    },
+    "U+03C5": {
+      "char": "υ",
+      "ord": 965,
+      "name": "upsilon"
+    },
+    "U+03C6": {
+      "char": "φ",
+      "ord": 966,
+      "name": "phi"
+    },
+    "U+03C7": {
+      "char": "χ",
+      "ord": 967,
+      "name": "chi"
+    },
+    "U+03C8": {
+      "char": "ψ",
+      "ord": 968,
+      "name": "psi"
+    },
+    "U+03C9": {
+      "char": "ω",
+      "ord": 969,
+      "name": "omega"
+    },
+    "U+0401": {
+      "char": "Ё",
+      "ord": 1025,
+      "name": "uni0401"
+    },
+    "U+0410": {
+      "char": "А",
+      "ord": 1040,
+      "name": "uni0410"
+    },
+    "U+0411": {
+      "char": "Б",
+      "ord": 1041,
+      "name": "uni0411"
+    },
+    "U+0412": {
+      "char": "В",
+      "ord": 1042,
+      "name": "uni0412"
+    },
+    "U+0413": {
+      "char": "Г",
+      "ord": 1043,
+      "name": "uni0413"
+    },
+    "U+0414": {
+      "char": "Д",
+      "ord": 1044,
+      "name": "uni0414"
+    },
+    "U+0415": {
+      "char": "Е",
+      "ord": 1045,
+      "name": "uni0415"
+    },
+    "U+0416": {
+      "char": "Ж",
+      "ord": 1046,
+      "name": "uni0416"
+    },
+    "U+0417": {
+      "char": "З",
+      "ord": 1047,
+      "name": "uni0417"
+    },
+    "U+0418": {
+      "char": "И",
+      "ord": 1048,
+      "name": "uni0418"
+    },
+    "U+0419": {
+      "char": "Й",
+      "ord": 1049,
+      "name": "uni0419"
+    },
+    "U+041A": {
+      "char": "К",
+      "ord": 1050,
+      "name": "uni041A"
+    },
+    "U+041B": {
+      "char": "Л",
+      "ord": 1051,
+      "name": "uni041B"
+    },
+    "U+041C": {
+      "char": "М",
+      "ord": 1052,
+      "name": "uni041C"
+    },
+    "U+041D": {
+      "char": "Н",
+      "ord": 1053,
+      "name": "uni041D"
+    },
+    "U+041E": {
+      "char": "О",
+      "ord": 1054,
+      "name": "uni041E"
+    },
+    "U+041F": {
+      "char": "П",
+      "ord": 1055,
+      "name": "uni041F"
+    },
+    "U+0420": {
+      "char": "Р",
+      "ord": 1056,
+      "name": "uni0420"
+    },
+    "U+0421": {
+      "char": "С",
+      "ord": 1057,
+      "name": "uni0421"
+    },
+    "U+0422": {
+      "char": "Т",
+      "ord": 1058,
+      "name": "uni0422"
+    },
+    "U+0423": {
+      "char": "У",
+      "ord": 1059,
+      "name": "uni0423"
+    },
+    "U+0424": {
+      "char": "Ф",
+      "ord": 1060,
+      "name": "uni0424"
+    },
+    "U+0425": {
+      "char": "Х",
+      "ord": 1061,
+      "name": "uni0425"
+    },
+    "U+0426": {
+      "char": "Ц",
+      "ord": 1062,
+      "name": "uni0426"
+    },
+    "U+0427": {
+      "char": "Ч",
+      "ord": 1063,
+      "name": "uni0427"
+    },
+    "U+0428": {
+      "char": "Ш",
+      "ord": 1064,
+      "name": "uni0428"
+    },
+    "U+0429": {
+      "char": "Щ",
+      "ord": 1065,
+      "name": "uni0429"
+    },
+    "U+042A": {
+      "char": "Ъ",
+      "ord": 1066,
+      "name": "uni042A"
+    },
+    "U+042B": {
+      "char": "Ы",
+      "ord": 1067,
+      "name": "uni042B"
+    },
+    "U+042C": {
+      "char": "Ь",
+      "ord": 1068,
+      "name": "uni042C"
+    },
+    "U+042D": {
+      "char": "Э",
+      "ord": 1069,
+      "name": "uni042D"
+    },
+    "U+042E": {
+      "char": "Ю",
+      "ord": 1070,
+      "name": "uni042E"
+    },
+    "U+042F": {
+      "char": "Я",
+      "ord": 1071,
+      "name": "uni042F"
+    },
+    "U+0430": {
+      "char": "а",
+      "ord": 1072,
+      "name": "uni0430"
+    },
+    "U+0431": {
+      "char": "б",
+      "ord": 1073,
+      "name": "uni0431"
+    },
+    "U+0432": {
+      "char": "в",
+      "ord": 1074,
+      "name": "uni0432"
+    },
+    "U+0433": {
+      "char": "г",
+      "ord": 1075,
+      "name": "uni0433"
+    },
+    "U+0434": {
+      "char": "д",
+      "ord": 1076,
+      "name": "uni0434"
+    },
+    "U+0435": {
+      "char": "е",
+      "ord": 1077,
+      "name": "uni0435"
+    },
+    "U+0436": {
+      "char": "ж",
+      "ord": 1078,
+      "name": "uni0436"
+    },
+    "U+0437": {
+      "char": "з",
+      "ord": 1079,
+      "name": "uni0437"
+    },
+    "U+0438": {
+      "char": "и",
+      "ord": 1080,
+      "name": "uni0438"
+    },
+    "U+0439": {
+      "char": "й",
+      "ord": 1081,
+      "name": "uni0439"
+    },
+    "U+043A": {
+      "char": "к",
+      "ord": 1082,
+      "name": "uni043A"
+    },
+    "U+043B": {
+      "char": "л",
+      "ord": 1083,
+      "name": "uni043B"
+    },
+    "U+043C": {
+      "char": "м",
+      "ord": 1084,
+      "name": "uni043C"
+    },
+    "U+043D": {
+      "char": "н",
+      "ord": 1085,
+      "name": "uni043D"
+    },
+    "U+043E": {
+      "char": "о",
+      "ord": 1086,
+      "name": "uni043E"
+    },
+    "U+043F": {
+      "char": "п",
+      "ord": 1087,
+      "name": "uni043F"
+    },
+    "U+0440": {
+      "char": "р",
+      "ord": 1088,
+      "name": "uni0440"
+    },
+    "U+0441": {
+      "char": "с",
+      "ord": 1089,
+      "name": "uni0441"
+    },
+    "U+0442": {
+      "char": "т",
+      "ord": 1090,
+      "name": "uni0442"
+    },
+    "U+0443": {
+      "char": "у",
+      "ord": 1091,
+      "name": "uni0443"
+    },
+    "U+0444": {
+      "char": "ф",
+      "ord": 1092,
+      "name": "uni0444"
+    },
+    "U+0445": {
+      "char": "х",
+      "ord": 1093,
+      "name": "uni0445"
+    },
+    "U+0446": {
+      "char": "ц",
+      "ord": 1094,
+      "name": "uni0446"
+    },
+    "U+0447": {
+      "char": "ч",
+      "ord": 1095,
+      "name": "uni0447"
+    },
+    "U+0448": {
+      "char": "ш",
+      "ord": 1096,
+      "name": "uni0448"
+    },
+    "U+0449": {
+      "char": "щ",
+      "ord": 1097,
+      "name": "uni0449"
+    },
+    "U+044A": {
+      "char": "ъ",
+      "ord": 1098,
+      "name": "uni044A"
+    },
+    "U+044B": {
+      "char": "ы",
+      "ord": 1099,
+      "name": "uni044B"
+    },
+    "U+044C": {
+      "char": "ь",
+      "ord": 1100,
+      "name": "uni044C"
+    },
+    "U+044D": {
+      "char": "э",
+      "ord": 1101,
+      "name": "uni044D"
+    },
+    "U+044E": {
+      "char": "ю",
+      "ord": 1102,
+      "name": "uni044E"
+    },
+    "U+044F": {
+      "char": "я",
+      "ord": 1103,
+      "name": "uni044F"
+    },
+    "U+0451": {
+      "char": "ё",
+      "ord": 1105,
+      "name": "uni0451"
+    },
+    "U+2014": {
+      "char": "—",
+      "ord": 8212,
+      "name": "emdash"
+    },
+    "U+2018": {
+      "char": "‘",
+      "ord": 8216,
+      "name": "quoteleft"
+    },
+    "U+2019": {
+      "char": "’",
+      "ord": 8217,
+      "name": "quoteright"
+    },
+    "U+201A": {
+      "char": "‚",
+      "ord": 8218,
+      "name": "quotesinglbase"
+    },
+    "U+201C": {
+      "char": "“",
+      "ord": 8220,
+      "name": "quotedblleft"
+    },
+    "U+201D": {
+      "char": "”",
+      "ord": 8221,
+      "name": "quotedblright"
+    },
+    "U+201E": {
+      "char": "„",
+      "ord": 8222,
+      "name": "quotedblbase"
+    },
+    "U+2039": {
+      "char": "‹",
+      "ord": 8249,
+      "name": "guilsinglleft"
+    },
+    "U+203A": {
+      "char": "›",
+      "ord": 8250,
+      "name": "guilsinglright"
+    },
+    "U+2074": {
+      "char": "⁴",
+      "ord": 8308,
+      "name": "uni2074"
+    },
+    "U+2075": {
+      "char": "⁵",
+      "ord": 8309,
+      "name": "uni2075"
+    },
+    "U+2076": {
+      "char": "⁶",
+      "ord": 8310,
+      "name": "uni2076"
+    },
+    "U+2077": {
+      "char": "⁷",
+      "ord": 8311,
+      "name": "uni2077"
+    },
+    "U+2078": {
+      "char": "⁸",
+      "ord": 8312,
+      "name": "uni2078"
+    },
+    "U+2079": {
+      "char": "⁹",
+      "ord": 8313,
+      "name": "uni2079"
+    },
+    "U+20AC": {
+      "char": "€",
+      "ord": 8364,
+      "name": "Euro"
+    },
+    "U+2116": {
+      "char": "№",
+      "ord": 8470,
+      "name": "uni2116"
+    },
+    "U+2122": {
+      "char": "™",
+      "ord": 8482,
+      "name": "trademark"
+    },
+    "U+2190": {
+      "char": "←",
+      "ord": 8592,
+      "name": "arrowleft"
+    },
+    "U+2192": {
+      "char": "→",
+      "ord": 8594,
+      "name": "arrowright"
+    },
+    "U+21D0": {
+      "char": "⇐",
+      "ord": 8656,
+      "name": "arrowdblleft"
+    },
+    "U+21D2": {
+      "char": "⇒",
+      "ord": 8658,
+      "name": "arrowdblright"
+    },
+    "U+21D4": {
+      "char": "⇔",
+      "ord": 8660,
+      "name": "arrowdblboth"
+    },
+    "U+2202": {
+      "char": "∂",
+      "ord": 8706,
+      "name": "partialdiff"
+    },
+    "U+220F": {
+      "char": "∏",
+      "ord": 8719,
+      "name": "product"
+    },
+    "U+2211": {
+      "char": "∑",
+      "ord": 8721,
+      "name": "summation"
+    },
+    "U+221A": {
+      "char": "√",
+      "ord": 8730,
+      "name": "radical"
+    },
+    "U+221E": {
+      "char": "∞",
+      "ord": 8734,
+      "name": "infinity"
+    },
+    "U+2220": {
+      "char": "∠",
+      "ord": 8736,
+      "name": "angle"
+    },
+    "U+222B": {
+      "char": "∫",
+      "ord": 8747,
+      "name": "integral"
+    },
+    "U+2260": {
+      "char": "≠",
+      "ord": 8800,
+      "name": "notequal"
+    },
+    "U+2264": {
+      "char": "≤",
+      "ord": 8804,
+      "name": "lessequal"
+    },
+    "U+2265": {
+      "char": "≥",
+      "ord": 8805,
+      "name": "greaterequal"
+    },
+    "U+2282": {
+      "char": "⊂",
+      "ord": 8834,
+      "name": "propersubset"
+    },
+    "U+2283": {
+      "char": "⊃",
+      "ord": 8835,
+      "name": "propersuperset"
+    },
+    "U+2284": {
+      "char": "⊄",
+      "ord": 8836,
+      "name": "notsubset"
+    },
+    "U+2285": {
+      "char": "⊅",
+      "ord": 8837,
+      "name": "uni2285"
+    },
+    "U+22C2": {
+      "char": "⋂",
+      "ord": 8898,
+      "name": "uni22C2"
+    },
+    "U+22C3": {
+      "char": "⋃",
+      "ord": 8899,
+      "name": "uni22C3"
+    }
+  },
+  "supported_chars_set": [
+    " ",
+    "!",
+    "\"",
+    "#",
+    "$",
+    "%",
+    "'",
+    "(",
+    ")",
+    "*",
+    "+",
+    ",",
+    "-",
+    ".",
+    "/",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    ":",
+    ";",
+    "<",
+    "=",
+    ">",
+    "?",
+    "@",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "[",
+    "]",
+    "^",
+    "_",
+    "`",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z",
+    "{",
+    "|",
+    "}",
+    "~",
+    "¡",
+    "¢",
+    "£",
+    "¥",
+    "§",
+    "©",
+    "«",
+    "®",
+    "°",
+    "±",
+    "²",
+    "³",
+    "µ",
+    "·",
+    "¹",
+    "»",
+    "¿",
+    "×",
+    "÷",
+    "ƒ",
+    "Δ",
+    "Ω",
+    "α",
+    "β",
+    "γ",
+    "δ",
+    "ζ",
+    "η",
+    "θ",
+    "λ",
+    "ν",
+    "π",
+    "ρ",
+    "σ",
+    "τ",
+    "υ",
+    "φ",
+    "χ",
+    "ψ",
+    "ω",
+    "Ё",
+    "А",
+    "Б",
+    "В",
+    "Г",
+    "Д",
+    "Е",
+    "Ж",
+    "З",
+    "И",
+    "Й",
+    "К",
+    "Л",
+    "М",
+    "Н",
+    "О",
+    "П",
+    "Р",
+    "С",
+    "Т",
+    "У",
+    "Ф",
+    "Х",
+    "Ц",
+    "Ч",
+    "Ш",
+    "Щ",
+    "Ъ",
+    "Ы",
+    "Ь",
+    "Э",
+    "Ю",
+    "Я",
+    "а",
+    "б",
+    "в",
+    "г",
+    "д",
+    "е",
+    "ж",
+    "з",
+    "и",
+    "й",
+    "к",
+    "л",
+    "м",
+    "н",
+    "о",
+    "п",
+    "р",
+    "с",
+    "т",
+    "у",
+    "ф",
+    "х",
+    "ц",
+    "ч",
+    "ш",
+    "щ",
+    "ъ",
+    "ы",
+    "ь",
+    "э",
+    "ю",
+    "я",
+    "ё",
+    "—",
+    "‘",
+    "’",
+    "‚",
+    "“",
+    "”",
+    "„",
+    "‹",
+    "›",
+    "⁴",
+    "⁵",
+    "⁶",
+    "⁷",
+    "⁸",
+    "⁹",
+    "€",
+    "№",
+    "™",
+    "←",
+    "→",
+    "⇐",
+    "⇒",
+    "⇔",
+    "∂",
+    "∏",
+    "∑",
+    "√",
+    "∞",
+    "∠",
+    "∫",
+    "≠",
+    "≤",
+    "≥",
+    "⊂",
+    "⊃",
+    "⊄",
+    "⊅",
+    "⋂",
+    "⋃"
+  ]
+}

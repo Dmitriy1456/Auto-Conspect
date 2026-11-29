@@ -1,0 +1,266 @@
+{
+  "figure_id": "01_sound_pressure_levels",
+  "width_px": 2800,
+  "height_px": 920,
+  "scale": 8.0,
+  "humanize_level": 0.6,
+  "text_boxes": [
+    {
+      "label": "63 Гц",
+      "box": [
+        212,
+        61,
+        539,
+        201
+      ]
+    },
+    {
+      "label": "63",
+      "box": [
+        993,
+        91,
+        1082,
+        171
+      ]
+    },
+    {
+      "label": "125 Гц",
+      "box": [
+        206,
+        228,
+        609,
+        365
+      ]
+    },
+    {
+      "label": "65",
+      "box": [
+        993,
+        257,
+        1087,
+        341
+      ]
+    },
+    {
+      "label": "250 Гц",
+      "box": [
+        211,
+        389,
+        612,
+        528
+      ]
+    },
+    {
+      "label": "64",
+      "box": [
+        992,
+        418,
+        1069,
+        497
+      ]
+    },
+    {
+      "label": "500 Гц",
+      "box": [
+        209,
+        555,
+        608,
+        691
+      ]
+    },
+    {
+      "label": "57",
+      "box": [
+        993,
+        587,
+        1107,
+        661
+      ]
+    },
+    {
+      "label": "1 кГц",
+      "box": [
+        213,
+        725,
+        555,
+        859
+      ]
+    },
+    {
+      "label": "54",
+      "box": [
+        996,
+        748,
+        1093,
+        830
+      ]
+    },
+    {
+      "label": "L_1",
+      "box": [
+        1527,
+        400,
+        1637,
+        520
+      ]
+    }
+  ],
+  "strokes": [
+    {
+      "kind": "line",
+      "ideal_start_pt": [
+        106.25,
+        17.25
+      ],
+      "ideal_end_pt": [
+        115.0,
+        17.25
+      ],
+      "ideal_len_pt": 8.75,
+      "actual_start_pt": [
+        106.25,
+        16.850970615244645
+      ],
+      "actual_end_pt": [
+        115.0,
+        17.222921217737095
+      ],
+      "max_perp_dev_pt": 0.4297,
+      "base_px": 18.0
+    },
+    {
+      "kind": "line",
+      "ideal_start_pt": [
+        106.25,
+        37.875
+      ],
+      "ideal_end_pt": [
+        115.0,
+        37.875
+      ],
+      "ideal_len_pt": 8.75,
+      "actual_start_pt": [
+        106.25,
+        37.98881771003764
+      ],
+      "actual_end_pt": [
+        115.0,
+        38.29296869544805
+      ],
+      "max_perp_dev_pt": 0.418,
+      "base_px": 18.0
+    },
+    {
+      "kind": "line",
+      "ideal_start_pt": [
+        106.25,
+        58.5
+      ],
+      "ideal_end_pt": [
+        115.0,
+        58.5
+      ],
+      "ideal_len_pt": 8.75,
+      "actual_start_pt": [
+        106.25,
+        58.45628270779658
+      ],
+      "actual_end_pt": [
+        115.0,
+        58.55192103474246
+      ],
+      "max_perp_dev_pt": 0.2957,
+      "base_px": 18.0
+    },
+    {
+      "kind": "line",
+      "ideal_start_pt": [
+        106.25,
+        79.125
+      ],
+      "ideal_end_pt": [
+        115.0,
+        79.125
+      ],
+      "ideal_len_pt": 8.75,
+      "actual_start_pt": [
+        106.25,
+        78.77986333839192
+      ],
+      "actual_end_pt": [
+        115.0,
+        78.93864594466218
+      ],
+      "max_perp_dev_pt": 0.3451,
+      "base_px": 18.0
+    },
+    {
+      "kind": "line",
+      "ideal_start_pt": [
+        106.25,
+        99.75
+      ],
+      "ideal_end_pt": [
+        115.0,
+        99.75
+      ],
+      "ideal_len_pt": 8.75,
+      "actual_start_pt": [
+        106.25,
+        99.79716776610695
+      ],
+      "actual_end_pt": [
+        115.0,
+        99.57223146910589
+      ],
+      "max_perp_dev_pt": 0.1778,
+      "base_px": 18.0
+    },
+    {
+      "kind": "curve",
+      "ideal_start_pt": [
+        161.875,
+        10.625
+      ],
+      "ideal_end_pt": [
+        178.125,
+        57.5
+      ],
+      "ideal_len_pt": 49.6118,
+      "actual_start_pt": [
+        161.97612233729805,
+        10.21560427981681
+      ],
+      "actual_end_pt": [
+        177.7618578614728,
+        58.026023041062736
+      ],
+      "max_perp_dev_pt": 0.0,
+      "base_px": 18.0
+    },
+    {
+      "kind": "curve",
+      "ideal_start_pt": [
+        178.125,
+        57.5
+      ],
+      "ideal_end_pt": [
+        161.375,
+        104.375
+      ],
+      "ideal_len_pt": 49.7778,
+      "actual_start_pt": [
+        177.85064163729572,
+        57.11254375562826
+      ],
+      "actual_end_pt": [
+        161.3647345921922,
+        104.33286294716547
+      ],
+      "max_perp_dev_pt": 0.0,
+      "base_px": 18.0
+    }
+  ],
+  "extra": {},
+  "physics_violations": []
+}

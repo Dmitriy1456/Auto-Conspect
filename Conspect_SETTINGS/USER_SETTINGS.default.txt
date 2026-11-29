@@ -1,0 +1,36 @@
+# Auto_Conspect Default User Settings (GOLD attempt_11 standard)
+# Version: 1.2.0 | Date: 2026-11-28
+# Overrides are read from Conspect_SETTINGS/Conspect_USER_SETTINGS.txt if present.
+
+HUMANIZE_LEVEL = 0.6
+BASE_SEED = 20260404
+
+# Page-level stroke thickness standards (pt on PDF page @ 300 DPI)
+# BOCHKAS 34pt reference median = 1.42 pt (measured across 30 letters on 3 pages)
+BOCHKAS_STROKE_PT = 1.42
+STROKE_MAIN_PT = 1.42
+STROKE_AUX_PT = 1.06
+STROKE_BOLD_PT = 1.60
+STROKE_MIN_PT = 1.28
+STROKE_AUX_MIN_PT = 0.90
+STROKE_PRINT_MIN_PT = 0.90
+
+# Canvas scale and base pixel values at SCALE = 8.0 (100% width = 2800 px = 350.0 pt)
+SCALE = 8.0
+CANVAS_W = 2800
+STROKE_MIN_PX = 10
+STROKE_AUX_MIN_PX = 7
+STROKE_MAIN_PX = 11
+STROKE_AUX_PX = 8
+STROKE_BOLD_PX = 12
+
+# Stroke pressure profile limits (start_boost <= +6%, end_taper down to 90%)
+PRESSURE_START_BOOST = 0.055
+PRESSURE_END_TAPER = 0.10
+PRESSURE_SLOW_MOD = 0.035
+
+# Formula & diagram typography thresholds
+FORMULA_BAR_WIDTH_PT = 1.42
+DIAGRAM_LABEL_MIN_PT = 24.0
+DIAGRAM_TICK_MIN_PT = 20.0
+DIAGRAM_SUB_MIN_PT = 18.0

@@ -1,0 +1,6 @@
+attempt_11 manual inspection pages:
+- D12 (strike_legibility): none in final attempt_11 (no strike edits present; negative & unit checks pass)
+- D14 (glyph clarity eps, rho, up, down, oint, vec): стр. [1, 2, 3, 4, 5, 6]
+- D22 (stroke parity curves/radicals/braces/borders vs BOCHKAS text): стр. [1, 2, 3, 4, 5, 6]
+- D30 (floating intra-paragraph left edge): стр. [1, 2, 3, 4, 5, 6]
+- D35/D36 (Maxwell table >=24pt cells & StrokeEngine curly brace): стр. [2, 4]
