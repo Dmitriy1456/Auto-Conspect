@@ -1,5 +1,5 @@
 # Auto_Conspect Default User Settings (GOLD attempt_11 standard)
-# Version: 1.2.0 | Date: 2026-11-28
+# Version: 1.3.0 | Date: 2026-12-03
 # Overrides are read from Conspect_SETTINGS/Conspect_USER_SETTINGS.txt if present.
 
 HUMANIZE_LEVEL = 0.6
@@ -34,3 +34,8 @@ FORMULA_BAR_WIDTH_PT = 1.42
 DIAGRAM_LABEL_MIN_PT = 24.0
 DIAGRAM_TICK_MIN_PT = 20.0
 DIAGRAM_SUB_MIN_PT = 18.0
+
+# Table typography (+60% vs 24pt baseline) & organic cell alignment
+TABLE_FONT_SCALE = 1.6
+TABLE_CELL_MIN_PT = 38.0
+TABLE_SUB_MIN_PT = 28.8

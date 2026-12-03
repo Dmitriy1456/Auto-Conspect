@@ -1,0 +1,1408 @@
+{
+  "figure_id": "06_maxwell_table_p1",
+  "width_px": 2800,
+  "height_px": 3827,
+  "scale": 8.0,
+  "insert_width_frac": 1.0,
+  "eff_scale": 8.0002,
+  "humanize_level": 0.6,
+  "text_boxes": [
+    {
+      "label": "Интеграль-",
+      "box": [
+        89,
+        77,
+        1043,
+        259
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "ная ф-ма",
+      "box": [
+        162,
+        269,
+        892,
+        403
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "Диф.",
+      "box": [
+        1253,
+        66,
+        1592,
+        286
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "ф-ма",
+      "box": [
+        1248,
+        297,
+        1648,
+        422
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "Физич.",
+      "box": [
+        1985,
+        81,
+        2533,
+        269
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "смысл",
+      "box": [
+        2020,
+        283,
+        2436,
+        378
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "{sym:oint}_l {vec:E} dl =",
+      "box": [
+        207,
+        599,
+        855,
+        886
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "('expr', ['-', ('frac', '∂', '∂t'), '(∫_S {vec:B} dS)'])",
+      "box": [
+        92,
+        896,
+        1039,
+        1218
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "rot {vec:E} =",
+      "box": [
+        1150,
+        730,
+        1644,
+        949
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "('expr', ['-', ('frac', '∂{vec:B}', '∂t')])",
+      "box": [
+        1191,
+        958,
+        1521,
+        1362
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "rot*_{(OR)}",
+      "box": [
+        1833,
+        486,
+        2286,
+        648
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "мат.",
+      "box": [
+        1837,
+        661,
+        2178,
+        742
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "операция,",
+      "box": [
+        1840,
+        756,
+        2593,
+        895
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "кот.",
+      "box": [
+        1844,
+        908,
+        2136,
+        989
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "показы-",
+      "box": [
+        1843,
+        999,
+        2414,
+        1118
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "вает что",
+      "box": [
+        1848,
+        1132,
+        2669,
+        1262
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "под rot",
+      "box": [
+        1851,
+        1271,
+        2355,
+        1426
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "описывает",
+      "box": [
+        1852,
+        1439,
+        2669,
+        1568
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ВП. Если",
+      "box": [
+        1852,
+        1579,
+        2560,
+        1731
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "меняется",
+      "box": [
+        1852,
+        1744,
+        2623,
+        1845
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "МП, то",
+      "box": [
+        1852,
+        1853,
+        2472,
+        1996
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "появл.",
+      "box": [
+        1852,
+        2010,
+        2299,
+        2140
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ВЭП.",
+      "box": [
+        1947,
+        2150,
+        2375,
+        2293
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "{sym:oint}_l {vec:H} dl =",
+      "box": [
+        249,
+        2357,
+        911,
+        2651
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "('expr', ['∫_S({vec:j}+', ('frac', '∂{vec:D}', '∂t'), ')d{vec:S}'])",
+      "box": [
+        133,
+        2661,
+        1005,
+        3062
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "МП",
+      "box": [
+        185,
+        3062,
+        427,
+        3180
+      ],
+      "role": "annotation",
+      "font_px": 256
+    },
+    {
+      "label": "ЭП",
+      "box": [
+        596,
+        3067,
+        795,
+        3176
+      ],
+      "role": "annotation",
+      "font_px": 256
+    },
+    {
+      "label": "('expr', ['H = ', ('frac', 'B', 'µµ_0'), ';'])",
+      "box": [
+        254,
+        3235,
+        881,
+        3567
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "D = {sym:epsilon}{sym:epsilon}_0 E",
+      "box": [
+        244,
+        3576,
+        916,
+        3761
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "rot {vec:H} =",
+      "box": [
+        1146,
+        2456,
+        1656,
+        2683
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "('expr', ['{vec:j} + ', ('frac', '∂{vec:D}', '∂t')])",
+      "box": [
+        1149,
+        2692,
+        1662,
+        3086
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ВМП",
+      "box": [
+        1834,
+        2409,
+        2285,
+        2554
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "порожда-",
+      "box": [
+        1840,
+        2567,
+        2557,
+        2689
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ется либо",
+      "box": [
+        1846,
+        2698,
+        2646,
+        2821
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ЭТ, либо",
+      "box": [
+        1842,
+        2830,
+        2520,
+        2972
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ПЭП (пер.",
+      "box": [
+        1839,
+        2981,
+        2702,
+        3168
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ЭП)",
+      "box": [
+        1882,
+        3181,
+        2169,
+        3330
+      ],
+      "role": "label",
+      "font_px": 310
+    }
+  ],
+  "strokes": [
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        6.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        344.0,
+        4.25
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        5.7428871316382395,
+        4.636094320375594
+      ],
+      "actual_end_pt": [
+        344.4309234068321,
+        4.636094320375594
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          4.25
+        ],
+        [
+          344.0,
+          4.25
+        ]
+      ],
+      "max_perp_dev_pt": 0.5323,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        344.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        344.0,
+        474.125
+      ],
+      "ideal_len_pt": 469.875,
+      "actual_start_pt": [
+        344.2056088054364,
+        4.644705435967255
+      ],
+      "actual_end_pt": [
+        343.5351818247252,
+        473.73029456403276
+      ],
+      "ideal_pts_pt": [
+        [
+          344.0,
+          4.25
+        ],
+        [
+          344.0,
+          474.125
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        344.0,
+        474.125
+      ],
+      "ideal_end_pt": [
+        6.0,
+        474.125
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        344.5504228770063,
+        473.73587054277397
+      ],
+      "actual_end_pt": [
+        5.3936268660222595,
+        473.73587054277397
+      ],
+      "ideal_pts_pt": [
+        [
+          344.0,
+          474.125
+        ],
+        [
+          6.0,
+          474.125
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        6.0,
+        474.125
+      ],
+      "ideal_end_pt": [
+        6.0,
+        4.25
+      ],
+      "ideal_len_pt": 469.875,
+      "actual_start_pt": [
+        5.863125506714641,
+        473.7324403655776
+      ],
+      "actual_end_pt": [
+        6.13151577303739,
+        4.642559634422384
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          474.125
+        ],
+        [
+          6.0,
+          4.25
+        ]
+      ],
+      "max_perp_dev_pt": 0.8156,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        6.0,
+        56.75
+      ],
+      "ideal_end_pt": [
+        344.0,
+        56.75
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        5.2799318904811825,
+        56.76724861836278
+      ],
+      "actual_end_pt": [
+        344.6238667089429,
+        56.863316373106215
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          56.75
+        ],
+        [
+          344.0,
+          56.75
+        ]
+      ],
+      "max_perp_dev_pt": 0.6494,
+      "base_px": 7.980193833001898
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        6.0,
+        290.625
+      ],
+      "ideal_end_pt": [
+        344.0,
+        290.625
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        5.601437274182938,
+        290.6871620551
+      ],
+      "actual_end_pt": [
+        344.50398181435816,
+        290.60514735179186
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          290.625
+        ],
+        [
+          344.0,
+          290.625
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 7.980193833001898
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        135.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        135.0,
+        474.125
+      ],
+      "ideal_len_pt": 469.875,
+      "actual_start_pt": [
+        135.1740772353479,
+        4.460917553565526
+      ],
+      "actual_end_pt": [
+        134.5508962681089,
+        473.91408244643446
+      ],
+      "ideal_pts_pt": [
+        [
+          135.0,
+          4.25
+        ],
+        [
+          135.0,
+          474.125
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 7.980193833001898
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        225.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        225.0,
+        474.125
+      ],
+      "ideal_len_pt": 469.875,
+      "actual_start_pt": [
+        224.60127100499292,
+        4.450571975784189
+      ],
+      "actual_end_pt": [
+        225.1356281207263,
+        473.9244280242158
+      ],
+      "ideal_pts_pt": [
+        [
+          225.0,
+          4.25
+        ],
+        [
+          225.0,
+          474.125
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 7.980193833001898
+    }
+  ],
+  "extra": {
+    "pressure": {
+      "start_boost": 0.055,
+      "end_taper": 0.1,
+      "end_taper_frac": [
+        0.12,
+        0.18
+      ],
+      "slow_mod": 0.035
+    },
+    "insert_width_frac": 1.0,
+    "eff_scale": 8.0002,
+    "is_table": true,
+    "table_part_index": 1,
+    "repeats_header": true,
+    "split_on_row_boundary": true,
+    "table_natural_align": true,
+    "cell_checks": [
+      {
+        "row": 0,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          34,
+          1080,
+          454
+        ],
+        "text_box": [
+          89,
+          77,
+          1043,
+          259
+        ],
+        "font_px": 323,
+        "label": "Интеграль-"
+      },
+      {
+        "row": 0,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          34,
+          1080,
+          454
+        ],
+        "text_box": [
+          162,
+          269,
+          892,
+          403
+        ],
+        "font_px": 323,
+        "label": "ная ф-ма"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          34,
+          1800,
+          454
+        ],
+        "text_box": [
+          1253,
+          66,
+          1592,
+          286
+        ],
+        "font_px": 323,
+        "label": "Диф."
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          34,
+          1800,
+          454
+        ],
+        "text_box": [
+          1248,
+          297,
+          1648,
+          422
+        ],
+        "font_px": 323,
+        "label": "ф-ма"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          34,
+          2752,
+          454
+        ],
+        "text_box": [
+          1985,
+          81,
+          2533,
+          269
+        ],
+        "font_px": 323,
+        "label": "Физич."
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          34,
+          2752,
+          454
+        ],
+        "text_box": [
+          2020,
+          283,
+          2436,
+          378
+        ],
+        "font_px": 323,
+        "label": "смысл"
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          454,
+          1080,
+          2325
+        ],
+        "text_box": [
+          207,
+          599,
+          855,
+          886
+        ],
+        "font_px": 310,
+        "label": "{sym:oint}_l {vec:E} dl ="
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          454,
+          1080,
+          2325
+        ],
+        "text_box": [
+          92,
+          896,
+          1039,
+          1218
+        ],
+        "font_px": 310,
+        "label": "('expr', ['-', ('frac', '∂', '∂t'), "
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          454,
+          1800,
+          2325
+        ],
+        "text_box": [
+          1150,
+          730,
+          1644,
+          949
+        ],
+        "font_px": 310,
+        "label": "rot {vec:E} ="
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          454,
+          1800,
+          2325
+        ],
+        "text_box": [
+          1191,
+          958,
+          1521,
+          1362
+        ],
+        "font_px": 310,
+        "label": "('expr', ['-', ('frac', '∂{vec:B}', "
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1833,
+          486,
+          2286,
+          648
+        ],
+        "font_px": 310,
+        "label": "rot*_{(OR)}"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1837,
+          661,
+          2178,
+          742
+        ],
+        "font_px": 310,
+        "label": "мат."
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1840,
+          756,
+          2593,
+          895
+        ],
+        "font_px": 310,
+        "label": "операция,"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1844,
+          908,
+          2136,
+          989
+        ],
+        "font_px": 310,
+        "label": "кот."
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1843,
+          999,
+          2414,
+          1118
+        ],
+        "font_px": 310,
+        "label": "показы-"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1848,
+          1132,
+          2669,
+          1262
+        ],
+        "font_px": 310,
+        "label": "вает что"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1851,
+          1271,
+          2355,
+          1426
+        ],
+        "font_px": 310,
+        "label": "под rot"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1852,
+          1439,
+          2669,
+          1568
+        ],
+        "font_px": 310,
+        "label": "описывает"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1852,
+          1579,
+          2560,
+          1731
+        ],
+        "font_px": 310,
+        "label": "ВП. Если"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1852,
+          1744,
+          2623,
+          1845
+        ],
+        "font_px": 310,
+        "label": "меняется"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1852,
+          1853,
+          2472,
+          1996
+        ],
+        "font_px": 310,
+        "label": "МП, то"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1852,
+          2010,
+          2299,
+          2140
+        ],
+        "font_px": 310,
+        "label": "появл."
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          454,
+          2752,
+          2325
+        ],
+        "text_box": [
+          1947,
+          2150,
+          2375,
+          2293
+        ],
+        "font_px": 310,
+        "label": "ВЭП."
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          2325,
+          1080,
+          3793
+        ],
+        "text_box": [
+          249,
+          2357,
+          911,
+          2651
+        ],
+        "font_px": 310,
+        "label": "{sym:oint}_l {vec:H} dl ="
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          2325,
+          1080,
+          3793
+        ],
+        "text_box": [
+          133,
+          2661,
+          1005,
+          3062
+        ],
+        "font_px": 310,
+        "label": "('expr', ['∫_S({vec:j}+', ('frac', '"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "annotation",
+        "cell_box": [
+          48,
+          2325,
+          1080,
+          3793
+        ],
+        "text_box": [
+          185,
+          3062,
+          427,
+          3180
+        ],
+        "font_px": 256,
+        "label": "МП"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "annotation",
+        "cell_box": [
+          48,
+          2325,
+          1080,
+          3793
+        ],
+        "text_box": [
+          596,
+          3067,
+          795,
+          3176
+        ],
+        "font_px": 256,
+        "label": "ЭП"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          2325,
+          1080,
+          3793
+        ],
+        "text_box": [
+          254,
+          3235,
+          881,
+          3567
+        ],
+        "font_px": 310,
+        "label": "('expr', ['H = ', ('frac', 'B', 'µµ_"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          2325,
+          1080,
+          3793
+        ],
+        "text_box": [
+          244,
+          3576,
+          916,
+          3761
+        ],
+        "font_px": 310,
+        "label": "D = {sym:epsilon}{sym:epsilon}_0 E"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          2325,
+          1800,
+          3793
+        ],
+        "text_box": [
+          1146,
+          2456,
+          1656,
+          2683
+        ],
+        "font_px": 310,
+        "label": "rot {vec:H} ="
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          2325,
+          1800,
+          3793
+        ],
+        "text_box": [
+          1149,
+          2692,
+          1662,
+          3086
+        ],
+        "font_px": 310,
+        "label": "('expr', ['{vec:j} + ', ('frac', '∂{"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          2325,
+          2752,
+          3793
+        ],
+        "text_box": [
+          1834,
+          2409,
+          2285,
+          2554
+        ],
+        "font_px": 310,
+        "label": "ВМП"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          2325,
+          2752,
+          3793
+        ],
+        "text_box": [
+          1840,
+          2567,
+          2557,
+          2689
+        ],
+        "font_px": 310,
+        "label": "порожда-"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          2325,
+          2752,
+          3793
+        ],
+        "text_box": [
+          1846,
+          2698,
+          2646,
+          2821
+        ],
+        "font_px": 310,
+        "label": "ется либо"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          2325,
+          2752,
+          3793
+        ],
+        "text_box": [
+          1842,
+          2830,
+          2520,
+          2972
+        ],
+        "font_px": 310,
+        "label": "ЭТ, либо"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          2325,
+          2752,
+          3793
+        ],
+        "text_box": [
+          1839,
+          2981,
+          2702,
+          3168
+        ],
+        "font_px": 310,
+        "label": "ПЭП (пер."
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          2325,
+          2752,
+          3793
+        ],
+        "text_box": [
+          1882,
+          3181,
+          2169,
+          3330
+        ],
+        "font_px": 310,
+        "label": "ЭП)"
+      }
+    ]
+  },
+  "physics_violations": []
+}

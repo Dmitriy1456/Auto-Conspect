@@ -1,6 +1,7 @@
 {
   "_comment": "Single source of truth for Auto_Conspect constants and QA thresholds. Do not edit without explicit user instruction and entry in 07_lessons_learned.md.",
-  "version": "1.2.0",
+  "version": "1.3.0",
+  "date": "2026-12-03",
   "base_seed": 20260404,
   "humanize_level_default": 0.6,
   "left_drift": {
@@ -81,7 +82,14 @@
     "wide_aspect_threshold": 2.5,
     "diagram_label_min_pt": 24.0,
     "diagram_tick_min_pt": 20.0,
-    "diagram_sub_min_pt": 18.0
+    "diagram_sub_min_pt": 18.0,
+    "table_font_scale": 1.6,
+    "table_cell_min_pt": 38.0,
+    "table_sub_min_pt": 28.8,
+    "table_font_px": 310,
+    "table_hdr_font_px": 323,
+    "table_sub_font_px": 240,
+    "table_note_font_px": 256
   },
   "humanize": {
     "text": {
@@ -215,6 +223,17 @@
       "enable_page_numbers": false,
       "enable_underlines": true,
       "enable_strikes": true
+    },
+    "table": {
+      "font_scale_vs_base": 1.6,
+      "cell_x_jitter_max_frac": 0.55,
+      "cell_y_jitter_range_frac": [0.12, 0.58],
+      "hdr_x_jitter_frac": 0.30,
+      "hdr_y_jitter_range_frac": [0.30, 0.65],
+      "prose_line_x_drift_px": 24,
+      "line_gap_jitter_px": [-3, 7],
+      "item_rot_deg": 0.75,
+      "min_x_offset_std_px": 6.0
     }
   },
   "qa": {

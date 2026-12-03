@@ -113,6 +113,35 @@ class TestStrokesAndLayoutD33ToD36(unittest.TestCase):
             self.assertIn("переполнение", msg)
             self.assertIn("фигурная скобка", msg)
 
+            # Old 24pt (194px) and mechanical identical dx=18 alignment MUST fail D36
+            mech_cells = [
+                {"cell_box": [100, 100 + i * 80, 700, 175 + i * 80], "text_box": [118, 115 + i * 80, 350, 165 + i * 80], "font_px": 194, "label": f"c{i}"}
+                for i in range(8)
+            ]
+            meta_mech = {
+                "figure_id": "01_tbl",
+                "width_px": 2800,
+                "height_px": 1000,
+                "scale": 8.0,
+                "strokes": [{"kind": "table_outer"}],
+                "text_boxes": [],
+                "extra": {"is_table": True, "has_brace": False, "cell_checks": mech_cells},
+            }
+            (td / "01_tbl.json").write_text(json.dumps(meta_mech), encoding="utf-8")
+            st2, msg2 = qa_audit.check_D36(fake_ctx, td)
+            self.assertEqual(st2, "FAIL")
+            self.assertIn("механическое выравнивание", msg2)
+            self.assertIn("< 38.0pt", msg2)
+
+            # +60% font_px=310 with varied natural offsets MUST pass D36
+            nat_offsets = [18, 52, 31, 88, 22, 64, 41, 79]
+            meta_mech["extra"]["cell_checks"] = [
+                {"cell_box": [100, 100 + i * 80, 700, 175 + i * 80], "text_box": [100 + nat_offsets[i], 115 + i * 80, 350 + nat_offsets[i], 165 + i * 80], "font_px": 310, "label": f"c{i}"}
+                for i in range(8)
+            ]
+            (td / "01_tbl.json").write_text(json.dumps(meta_mech), encoding="utf-8")
+            self.assertEqual(qa_audit.check_D36(fake_ctx, td)[0], "PASS")
+
     def test_attempt11_passes_D33_to_D36_when_built(self):
         pdf_p = RESULT_DIR / "Conspect_RESULT--attempt_11" / "Конспект_attempt_11.pdf"
         img_d = IMG_ROOT / "Conspect_IMG--attempt_11"
@@ -141,7 +170,7 @@ class TestStrokesAndLayoutD33ToD36(unittest.TestCase):
             out = Path(tmpd)
             generate_emw_illustrations.generate_all(attempt_n=11, output_dir=out)
             gold_imgs = sorted((gold_dir / "img").glob("[0-9]*.png"))
-            self.assertEqual(len(gold_imgs), 6)
+            self.assertEqual(len(gold_imgs), 7)
             for gp in gold_imgs:
                 rp = out / gp.name
                 self.assertTrue(rp.exists(), f"Missing regenerated {gp.name}")

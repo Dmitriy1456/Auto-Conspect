@@ -1,0 +1,898 @@
+{
+  "figure_id": "06_maxwell_table_p2",
+  "width_px": 2800,
+  "height_px": 1912,
+  "scale": 8.0,
+  "insert_width_frac": 1.0,
+  "eff_scale": 8.0002,
+  "humanize_level": 0.6,
+  "text_boxes": [
+    {
+      "label": "Интеграль-",
+      "box": [
+        85,
+        72,
+        1047,
+        253
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "ная ф-ма",
+      "box": [
+        185,
+        261,
+        907,
+        393
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "Диф.",
+      "box": [
+        1319,
+        66,
+        1660,
+        285
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "ф-ма",
+      "box": [
+        1255,
+        293,
+        1653,
+        417
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "Физич.",
+      "box": [
+        1940,
+        78,
+        2488,
+        267
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "смысл",
+      "box": [
+        2013,
+        278,
+        2432,
+        371
+      ],
+      "role": "label",
+      "font_px": 323
+    },
+    {
+      "label": "{sym:oint} {vec:D} d{vec:S} =",
+      "box": [
+        120,
+        539,
+        768,
+        783
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "∫ {sym:rho} dV",
+      "box": [
+        163,
+        794,
+        705,
+        999
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "div {vec:D} = {sym:rho}",
+      "box": [
+        1107,
+        481,
+        1756,
+        750
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "({sym:rho} - пл.",
+      "box": [
+        1112,
+        760,
+        1649,
+        944
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "эз).",
+      "box": [
+        1176,
+        955,
+        1434,
+        1118
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ЭП",
+      "box": [
+        1824,
+        507,
+        2064,
+        637
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "рожда-",
+      "box": [
+        1824,
+        650,
+        2385,
+        780
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "ется ЭЗ.",
+      "box": [
+        1843,
+        793,
+        2506,
+        934
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "{sym:oint} {vec:B} d{vec:S} = 0",
+      "box": [
+        162,
+        1318,
+        933,
+        1569
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "div {vec:B} = 0.",
+      "box": [
+        1128,
+        1223,
+        1756,
+        1456
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "У МП нет",
+      "box": [
+        1852,
+        1182,
+        2691,
+        1332
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "МЗ. МП",
+      "box": [
+        1852,
+        1342,
+        2468,
+        1489
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "всегда",
+      "box": [
+        1856,
+        1498,
+        2434,
+        1658
+      ],
+      "role": "label",
+      "font_px": 310
+    },
+    {
+      "label": "вихревое.",
+      "box": [
+        1857,
+        1671,
+        2701,
+        1846
+      ],
+      "role": "label",
+      "font_px": 310
+    }
+  ],
+  "strokes": [
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        6.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        344.0,
+        4.25
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        5.565748536418034,
+        4.646829713953528
+      ],
+      "actual_end_pt": [
+        344.69198882891675,
+        4.646829713953528
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          4.25
+        ],
+        [
+          344.0,
+          4.25
+        ]
+      ],
+      "max_perp_dev_pt": 0.717,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        344.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        344.0,
+        234.75
+      ],
+      "ideal_len_pt": 230.5,
+      "actual_start_pt": [
+        343.95221026693673,
+        4.652556340863985
+      ],
+      "actual_end_pt": [
+        343.61177919543,
+        234.34744365913602
+      ],
+      "ideal_pts_pt": [
+        [
+          344.0,
+          4.25
+        ],
+        [
+          344.0,
+          234.75
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        344.0,
+        234.75
+      ],
+      "ideal_end_pt": [
+        6.0,
+        234.75
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        343.88477996652693,
+        234.36717545992252
+      ],
+      "actual_end_pt": [
+        5.19868571051569,
+        234.36717545992252
+      ],
+      "ideal_pts_pt": [
+        [
+          344.0,
+          234.75
+        ],
+        [
+          6.0,
+          234.75
+        ]
+      ],
+      "max_perp_dev_pt": 0.7423,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_outer",
+      "stroke_class": "main",
+      "ideal_start_pt": [
+        6.0,
+        234.75
+      ],
+      "ideal_end_pt": [
+        6.0,
+        4.25
+      ],
+      "ideal_len_pt": 230.5,
+      "actual_start_pt": [
+        5.617613329223517,
+        234.3612985949646
+      ],
+      "actual_end_pt": [
+        6.429404658154472,
+        4.638701405035395
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          234.75
+        ],
+        [
+          6.0,
+          4.25
+        ]
+      ],
+      "max_perp_dev_pt": 0.7606,
+      "base_px": 10.860259663078013
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        6.0,
+        56.125
+      ],
+      "ideal_end_pt": [
+        344.0,
+        56.125
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        6.191277949691329,
+        55.73629072153851
+      ],
+      "actual_end_pt": [
+        344.5176777018576,
+        55.71133166103253
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          56.125
+        ],
+        [
+          344.0,
+          56.125
+        ]
+      ],
+      "max_perp_dev_pt": 0.87,
+      "base_px": 7.980193833001898
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        6.0,
+        143.75
+      ],
+      "ideal_end_pt": [
+        344.0,
+        143.75
+      ],
+      "ideal_len_pt": 338.0,
+      "actual_start_pt": [
+        5.697943562932338,
+        144.12768909248476
+      ],
+      "actual_end_pt": [
+        344.3489782700924,
+        143.96071800291125
+      ],
+      "ideal_pts_pt": [
+        [
+          6.0,
+          143.75
+        ],
+        [
+          344.0,
+          143.75
+        ]
+      ],
+      "max_perp_dev_pt": 0.5743,
+      "base_px": 7.980193833001898
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        135.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        135.0,
+        234.75
+      ],
+      "ideal_len_pt": 230.5,
+      "actual_start_pt": [
+        135.34328446637448,
+        4.454022373434047
+      ],
+      "actual_end_pt": [
+        135.22640842609687,
+        234.54597762656596
+      ],
+      "ideal_pts_pt": [
+        [
+          135.0,
+          4.25
+        ],
+        [
+          135.0,
+          234.75
+        ]
+      ],
+      "max_perp_dev_pt": 0.4831,
+      "base_px": 7.980193833001898
+    },
+    {
+      "kind": "table_inner",
+      "stroke_class": "aux",
+      "ideal_start_pt": [
+        225.0,
+        4.25
+      ],
+      "ideal_end_pt": [
+        225.0,
+        234.75
+      ],
+      "ideal_len_pt": 230.5,
+      "actual_start_pt": [
+        224.96620483038134,
+        4.458739202489888
+      ],
+      "actual_end_pt": [
+        225.01982915526074,
+        234.54126079751012
+      ],
+      "ideal_pts_pt": [
+        [
+          225.0,
+          4.25
+        ],
+        [
+          225.0,
+          234.75
+        ]
+      ],
+      "max_perp_dev_pt": 0.647,
+      "base_px": 7.980193833001898
+    }
+  ],
+  "extra": {
+    "pressure": {
+      "start_boost": 0.055,
+      "end_taper": 0.1,
+      "end_taper_frac": [
+        0.12,
+        0.18
+      ],
+      "slow_mod": 0.035
+    },
+    "insert_width_frac": 1.0,
+    "eff_scale": 8.0002,
+    "is_table": true,
+    "table_part_index": 2,
+    "repeats_header": true,
+    "split_on_row_boundary": true,
+    "table_natural_align": true,
+    "cell_checks": [
+      {
+        "row": 0,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          34,
+          1080,
+          449
+        ],
+        "text_box": [
+          85,
+          72,
+          1047,
+          253
+        ],
+        "font_px": 323,
+        "label": "Интеграль-"
+      },
+      {
+        "row": 0,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          34,
+          1080,
+          449
+        ],
+        "text_box": [
+          185,
+          261,
+          907,
+          393
+        ],
+        "font_px": 323,
+        "label": "ная ф-ма"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          34,
+          1800,
+          449
+        ],
+        "text_box": [
+          1319,
+          66,
+          1660,
+          285
+        ],
+        "font_px": 323,
+        "label": "Диф."
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          34,
+          1800,
+          449
+        ],
+        "text_box": [
+          1255,
+          293,
+          1653,
+          417
+        ],
+        "font_px": 323,
+        "label": "ф-ма"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          34,
+          2752,
+          449
+        ],
+        "text_box": [
+          1940,
+          78,
+          2488,
+          267
+        ],
+        "font_px": 323,
+        "label": "Физич."
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          34,
+          2752,
+          449
+        ],
+        "text_box": [
+          2013,
+          278,
+          2432,
+          371
+        ],
+        "font_px": 323,
+        "label": "смысл"
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          449,
+          1080,
+          1150
+        ],
+        "text_box": [
+          120,
+          539,
+          768,
+          783
+        ],
+        "font_px": 310,
+        "label": "{sym:oint} {vec:D} d{vec:S} ="
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          449,
+          1080,
+          1150
+        ],
+        "text_box": [
+          163,
+          794,
+          705,
+          999
+        ],
+        "font_px": 310,
+        "label": "∫ {sym:rho} dV"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          449,
+          1800,
+          1150
+        ],
+        "text_box": [
+          1107,
+          481,
+          1756,
+          750
+        ],
+        "font_px": 310,
+        "label": "div {vec:D} = {sym:rho}"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          449,
+          1800,
+          1150
+        ],
+        "text_box": [
+          1112,
+          760,
+          1649,
+          944
+        ],
+        "font_px": 310,
+        "label": "({sym:rho} - пл."
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          449,
+          1800,
+          1150
+        ],
+        "text_box": [
+          1176,
+          955,
+          1434,
+          1118
+        ],
+        "font_px": 310,
+        "label": "эз)."
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          449,
+          2752,
+          1150
+        ],
+        "text_box": [
+          1824,
+          507,
+          2064,
+          637
+        ],
+        "font_px": 310,
+        "label": "ЭП"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          449,
+          2752,
+          1150
+        ],
+        "text_box": [
+          1824,
+          650,
+          2385,
+          780
+        ],
+        "font_px": 310,
+        "label": "рожда-"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          449,
+          2752,
+          1150
+        ],
+        "text_box": [
+          1843,
+          793,
+          2506,
+          934
+        ],
+        "font_px": 310,
+        "label": "ется ЭЗ."
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "role": "label",
+        "cell_box": [
+          48,
+          1150,
+          1080,
+          1878
+        ],
+        "text_box": [
+          162,
+          1318,
+          933,
+          1569
+        ],
+        "font_px": 310,
+        "label": "{sym:oint} {vec:B} d{vec:S} = 0"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "role": "label",
+        "cell_box": [
+          1080,
+          1150,
+          1800,
+          1878
+        ],
+        "text_box": [
+          1128,
+          1223,
+          1756,
+          1456
+        ],
+        "font_px": 310,
+        "label": "div {vec:B} = 0."
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          1150,
+          2752,
+          1878
+        ],
+        "text_box": [
+          1852,
+          1182,
+          2691,
+          1332
+        ],
+        "font_px": 310,
+        "label": "У МП нет"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          1150,
+          2752,
+          1878
+        ],
+        "text_box": [
+          1852,
+          1342,
+          2468,
+          1489
+        ],
+        "font_px": 310,
+        "label": "МЗ. МП"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          1150,
+          2752,
+          1878
+        ],
+        "text_box": [
+          1856,
+          1498,
+          2434,
+          1658
+        ],
+        "font_px": 310,
+        "label": "всегда"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "role": "label",
+        "cell_box": [
+          1800,
+          1150,
+          2752,
+          1878
+        ],
+        "text_box": [
+          1857,
+          1671,
+          2701,
+          1846
+        ],
+        "font_px": 310,
+        "label": "вихревое."
+      }
+    ]
+  },
+  "physics_violations": []
+}

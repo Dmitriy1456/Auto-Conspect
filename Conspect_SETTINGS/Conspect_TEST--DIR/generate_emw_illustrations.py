@@ -579,9 +579,42 @@ def _render_cell_item_img(item, f_cell, f_sub, rng, level):
     raise ValueError(f"Unknown cell item: {item!r}")
 
 
+def _apply_natural_tilt(im: Image.Image, angle_deg: float) -> Image.Image:
+    """Applies subtle handwritten micro-tilt strictly in monochrome alpha (D18-safe)."""
+    if abs(angle_deg) < 0.05:
+        return im
+    alpha = im.split()[3].rotate(angle_deg, resample=Image.BICUBIC, expand=True)
+    rgba = Image.new("RGBA", alpha.size, (0, 0, 0, 0))
+    rgba.paste((0, 0, 0, 255), mask=alpha)
+    bb = rgba.getbbox()
+    return enforce_monochrome_black(rgba.crop(bb) if bb else rgba)
+
+
+def _hyphenate_table_word(word: str):
+    """Syllable hyphenation table for long Russian words in wide-font table columns."""
+    hyph_map = {
+        "порождается": ["порожда-", "ется"],
+        "показывает": ["показы-", "вает"],
+        "рождается": ["рожда-", "ется"],
+        "описывает": ["описы-", "вает"],
+        "операция,": ["опера-", "ция,"],
+        "меняется": ["меня-", "ется"],
+        "вихревое.": ["вихре-", "вое."],
+    }
+    return hyph_map.get(word, [word])
+
+
 def _wrap_prose_lines(text: str, max_w_px: int, f_cell, f_sub, rng, level):
-    """Greedily wraps cell prose on word boundaries using actual rendered _render_math_text_img widths."""
-    words = text.split(" ")
+    """Wraps cell prose on word boundaries with Russian syllable hyphenation fallback."""
+    raw_words = text.split(" ")
+    words = []
+    for w in raw_words:
+        im, _ = _render_math_text_img(w, f_cell, f_sub, rng=rng, level=level)
+        if im.size[0] > max_w_px:
+            words.extend(_hyphenate_table_word(w))
+        else:
+            words.append(w)
+
     lines = []
     cur = []
     for w in words:
@@ -597,134 +630,92 @@ def _wrap_prose_lines(text: str, max_w_px: int, f_cell, f_sub, rng, level):
     return lines
 
 
-def generate_06_maxwell_table(output_dir: Path):
+def _render_maxwell_table_part(output_dir: Path, part_idx: int, rows_spec, col_bounds, f_cell, f_sub, f_note):
+    """Renders one part of the Maxwell table (100% width, >=38pt cell text, natural human alignment)."""
     W = CANVAS_W
-    x_outer_l, x_outer_r = 48, W - 48
-    # Balanced asymmetric column split at >=24pt (>=193px) with clean padding & spaces around '='
-    col_bounds = [
-        (x_outer_l, 1152),
-        (1152, 1832),
-        (1832, x_outer_r),
-    ]
-    pad_x = 18
-    pad_y = 15
-    line_gap = 5
+    x_outer_l, x_outer_r = col_bounds[0][0], col_bounds[-1][1]
+    pad_x = 24
+    pad_y = 32
+    line_gap = 10
+    drift_headroom_px = 40
 
-    # At 100% page width (~8.005 px/pt), 194px = 24.24pt (>= 24pt min!), 150px = 18.7pt (>= 18pt min!)
-    tbl_font_px = 194
-    f_cell = ImageFont.truetype(str(FONT_PATH), tbl_font_px)
-    f_sub = ImageFont.truetype(str(FONT_PATH), 150)
-    f_hdr = ImageFont.truetype(str(FONT_PATH), 202)
-    f_note = ImageFont.truetype(str(FONT_PATH), 160)
-
+    tbl_cfg = HUMANIZE.get("table", {})
     lvl = HUMANIZE_LEVEL
-    rng_tbl = random.Random(make_seed("maxwell_table_layout"))
+    rng_tbl = random.Random(make_seed("maxwell_table_layout", f"p{part_idx}"))
+    rng_align = random.Random(make_seed("maxwell_table_align", f"p{part_idx}"))
 
-    rows_spec = [
-        # Row 0: Header
-        {
-            "is_header": True,
-            "cells": [
-                {"align": "center", "items": ["Интегральная", "ф-ма"], "font": f_hdr},
-                {"align": "center", "items": ["Диф. ф-ма"], "font": f_hdr},
-                {"align": "center", "items": ["Физич. смысл"], "font": f_hdr},
-            ],
-        },
-        # Row 1: Faraday-Maxwell
-        {
-            "is_header": False,
-            "cells": [
-                {"align": "left", "items": [("expr", ["{sym:oint}_l {vec:E} dl = -", ("frac", "∂", "∂t"), "(∫_S {vec:B} dS)"])]},
-                {"align": "left", "items": [("expr", ["rot {vec:E} = -", ("frac", "∂{vec:B}", "∂t")])]},
-                {"align": "wrap", "text": "rot*_{(OR)} мат. операция, кот. показывает что под rot описывает ВП. Если меняется МП, то появл. ВЭП."},
-            ],
-        },
-        # Row 2: Ampere-Maxwell + constitutive relations
-        {
-            "is_header": False,
-            "cells": [
-                {
-                    "align": "left",
-                    "items": [
-                        ("expr", ["{sym:oint}_l {vec:H} dl = ∫_S({vec:j}+", ("frac", "∂{vec:D}", "∂t"), ")d{vec:S}"]),
-                        {"note_row": [("МП", 155), ("ЭП", 855)]},
-                        ("expr", ["H = ", ("frac", "B", "µµ_0"), "; D = {sym:epsilon}{sym:epsilon}_0 E"]),
-                    ],
-                },
-                {"align": "left", "items": [("expr", ["rot {vec:H} = {vec:j}+", ("frac", "∂{vec:D}", "∂t")])]},
-                {"align": "wrap", "text": "ВМП порождается либо ЭТ, либо ПЭП (пер. ЭП)"},
-            ],
-        },
-        # Row 3: Gauss for D
-        {
-            "is_header": False,
-            "cells": [
-                {"align": "left", "items": ["{sym:oint} {vec:D} d{vec:S} = ∫ {sym:rho} dV"]},
-                {"align": "left", "items": ["div {vec:D} = {sym:rho}", "({sym:rho} - пл. эз)."]},
-                {"align": "wrap", "text": "ЭП рождается ЭЗ."},
-            ],
-        },
-        # Row 4: Gauss for B
-        {
-            "is_header": False,
-            "cells": [
-                {"align": "left", "items": ["{sym:oint} {vec:B} d{vec:S} = 0"]},
-                {"align": "left", "items": ["div {vec:B} = 0."]},
-                {"align": "wrap", "text": "У МП нет МЗ. МП всегда вихревое."},
-            ],
-        },
-    ]
+    item_rot_max = float(tbl_cfg.get("item_rot_deg", 0.75)) * lvl
+    gap_jit_lo, gap_jit_hi = tbl_cfg.get("line_gap_jitter_px", [-3, 7])
+    hdr_x_jit = float(tbl_cfg.get("hdr_x_jitter_frac", 0.30))
+    hdr_y_lo, hdr_y_hi = tbl_cfg.get("hdr_y_jitter_range_frac", [0.30, 0.65])
+    cell_x_max = float(tbl_cfg.get("cell_x_jitter_max_frac", 0.55))
+    cell_y_lo, cell_y_hi = tbl_cfg.get("cell_y_jitter_range_frac", [0.12, 0.58])
+    prose_drift_px = float(tbl_cfg.get("prose_line_x_drift_px", 24.0)) * lvl
 
-    # Measure & pre-render every cell item so row heights strictly fit content without shrinking fonts
+    # Pass 0: Render & tilt cell items and pre-roll vertical line gaps so row heights strictly fit
     rendered_rows = []
     for r_idx, row in enumerate(rows_spec):
         cell_renders = []
         row_h = 0
+        is_hdr = bool(row.get("is_header", False))
         for c_idx, cell in enumerate(row["cells"]):
             cx1, cx2 = col_bounds[c_idx]
             usable_w = (cx2 - cx1) - 2 * pad_x
             cf = cell.get("font", f_cell)
             item_imgs = []
             if cell["align"] == "wrap":
-                wrapped = _wrap_prose_lines(cell["text"], usable_w, cf, f_sub, rng_tbl, lvl)
+                wrap_w = max(120, usable_w - drift_headroom_px)
+                wrapped = _wrap_prose_lines(cell["text"], wrap_w, cf, f_sub, rng_tbl, lvl)
                 for wl in wrapped:
                     im = _render_cell_item_img(wl, cf, f_sub, rng_tbl, lvl)
+                    im = _apply_natural_tilt(im, rng_align.uniform(-item_rot_max, item_rot_max))
                     item_imgs.append(("img", im, wl, cf.size))
             else:
                 for it in cell["items"]:
                     if isinstance(it, dict) and "note_row" in it:
-                        # Small paired "МП" / "ЭП" annotations beneath integral formula
                         notes = []
                         max_nh = 0
                         for ntxt, nx_off in it["note_row"]:
                             nim, _ = _render_math_text_img(ntxt, f_note, f_sub, rng=rng_tbl, level=lvl)
+                            nim = _apply_natural_tilt(nim, rng_align.uniform(-item_rot_max, item_rot_max))
                             max_nh = max(max_nh, nim.size[1])
                             notes.append((nim, nx_off, ntxt))
                         item_imgs.append(("notes", notes, max_nh, f_note.size))
                     else:
                         im = _render_cell_item_img(it, cf, f_sub, rng_tbl, lvl)
+                        im = _apply_natural_tilt(im, rng_align.uniform(-item_rot_max, item_rot_max))
                         item_imgs.append(("img", im, str(it), cf.size))
 
+            pre_gaps = []
             content_h = 0
             for k_it, entry in enumerate(item_imgs):
                 if entry[0] == "img":
-                    content_h += entry[1].size[1]
                     if k_it > 0:
                         prev_was_note = (item_imgs[k_it - 1][0] == "notes")
-                        content_h += (26 if prev_was_note else line_gap)
+                        g_val = (32 if prev_was_note else line_gap) + int(round(rng_align.uniform(gap_jit_lo, gap_jit_hi) * lvl))
+                        g_val = max(4, g_val)
+                        pre_gaps.append(g_val)
+                        content_h += g_val
+                    else:
+                        pre_gaps.append(0)
+                    content_h += entry[1].size[1]
                 else:
-                    content_h += entry[2] + 8
+                    g_val = int(round(rng_align.uniform(-6, 4) * lvl))
+                    pre_gaps.append(g_val)
+                    content_h += max(12, entry[2] + 18 + g_val)
+
             row_h = max(row_h, content_h + 2 * pad_y)
-            cell_renders.append((item_imgs, cell["align"]))
+            cell_renders.append((item_imgs, pre_gaps, content_h, cell["align"], is_hdr))
         rendered_rows.append((row_h, cell_renders))
 
-    y_top_outer = 32
+    y_top_outer = 34
     y_rows = [y_top_outer]
     for rh, _ in rendered_rows:
         y_rows.append(y_rows[-1] + rh)
-    H = y_rows[-1] + 32
+    H = y_rows[-1] + 34
 
-    b = DiagramBuilder(W, H, "06_maxwell_table", force_full_width=True)
+    fig_id = f"06_maxwell_table_p{part_idx}"
+    b = DiagramBuilder(W, H, fig_id, force_full_width=True)
     w_main = b.w_main()
     w_aux = b.w_aux()
     rng = b.child_rng("tbl")
@@ -745,59 +736,179 @@ def generate_06_maxwell_table(output_dir: Path):
     for xc, _ in col_bounds[1:]:
         draw_quick_hand_line(b.draw, xc, y_top_outer, xc, y_bot_outer, width=w_aux, rng=rng, kind="table_inner", stroke_class="aux")
 
-    # Pass 2: Composite cell text onto b.text_img and populate D36 cell_checks + D35 text_boxes
+    # Pass 2: Composite cell text with seeded organic random (x, y) placement + D35/D36 metadata
     cell_checks = []
     for r_idx, (row_h, cell_renders) in enumerate(rendered_rows):
         cy1, cy2 = y_rows[r_idx], y_rows[r_idx + 1]
-        for c_idx, (item_imgs, align_mode) in enumerate(cell_renders):
+        for c_idx, (item_imgs, pre_gaps, content_h, align_mode, is_hdr) in enumerate(cell_renders):
             cx1, cx2 = col_bounds[c_idx]
-            curr_y = cy1 + pad_y
             cell_box = [cx1, cy1, cx2, cy2]
+            v_slack = max(0, (cy2 - cy1) - 2 * pad_y - content_h)
+            if is_hdr:
+                y_frac = rng_align.uniform(hdr_y_lo, hdr_y_hi)
+            else:
+                y_frac = rng_align.uniform(cell_y_lo, cell_y_hi)
+            curr_y = cy1 + pad_y + int(round(v_slack * y_frac * lvl))
+
+            # Precompute cell-level organic horizontal base for prose & formulas
+            img_widths = [e[1].size[0] for e in item_imgs if e[0] == "img"]
+            min_h_slack = min([max(0, (cx2 - cx1) - 2 * pad_x - w) for w in img_widths], default=0)
+            prose_base_dx = rng_align.uniform(0.0, min(36.0, min_h_slack * 0.60)) * lvl
+            prose_drift = rng_align.uniform(-prose_drift_px * 0.5, prose_drift_px * 0.5)
+            cell_style = rng_align.choice(["loose_left", "indented", "opt_center"])
+            cell_base_frac = {"loose_left": rng_align.uniform(0.03, 0.22), "indented": rng_align.uniform(0.18, 0.42), "opt_center": rng_align.uniform(0.28, cell_x_max)}[cell_style]
+
             for k_it, entry in enumerate(item_imgs):
                 if entry[0] == "notes":
                     _, notes, max_nh, fpx = entry
-                    curr_y -= 6
-                    for nim, nx_off, ntxt in notes:
-                        px = min(cx2 - pad_x - nim.size[0], cx1 + pad_x + nx_off)
-                        py = curr_y
+                    curr_y += pre_gaps[k_it]
+                    for n_i, (nim, nx_off, ntxt) in enumerate(notes):
+                        nx_jit = int(round(rng_align.uniform(-16.0, 22.0) * lvl))
+                        px = min(cx2 - pad_x - nim.size[0], max(cx1 + pad_x, cx1 + pad_x + nx_off + nx_jit))
+                        ny_jit = int(round(rng_align.uniform(-4.0, 5.0) * lvl))
+                        py = min(cy2 - pad_y - nim.size[1], max(cy1 + pad_y, curr_y + ny_jit))
                         b.text_img.alpha_composite(nim, (px, py))
                         tbox = [px, py, px + nim.size[0], py + nim.size[1]]
                         b.text_boxes.append((ntxt, tuple(tbox)))
                         b.text_box_meta.append({"label": ntxt, "box": tbox, "role": "annotation", "font_px": int(fpx)})
-                    curr_y += max_nh + 16
+                        cell_checks.append({
+                            "row": r_idx, "col": c_idx, "role": "annotation",
+                            "cell_box": cell_box, "text_box": tbox, "font_px": int(fpx), "label": ntxt[:36],
+                        })
+                    curr_y += max_nh + 18
                 else:
                     _, im, lbl_txt, fpx = entry
+                    curr_y += pre_gaps[k_it]
+                    h_slack = max(0, (cx2 - cx1) - 2 * pad_x - im.size[0])
                     if align_mode == "center":
-                        px = (cx1 + cx2 - im.size[0]) // 2
+                        frac = 0.5 + rng_align.uniform(-hdr_x_jit, hdr_x_jit) * lvl
+                        px = cx1 + pad_x + int(round(h_slack * max(0.08, min(0.92, frac))))
+                    elif align_mode == "wrap":
+                        prose_drift = max(-prose_drift_px, min(prose_drift_px, prose_drift + rng_align.uniform(-14.0, 14.0) * lvl))
+                        extra_short = (h_slack * rng_align.uniform(0.05, 0.34) * lvl) if (k_it == len(item_imgs) - 1 and h_slack > 180) else 0.0
+                        px = cx1 + pad_x + int(round(prose_base_dx + prose_drift + extra_short))
                     else:
-                        px = cx1 + pad_x
-                    py = curr_y
+                        item_frac = max(0.02, min(cell_x_max, cell_base_frac + rng_align.uniform(-0.16, 0.22) * lvl + (0.08 if k_it > 0 else 0.0)))
+                        px = cx1 + pad_x + int(round(h_slack * item_frac))
+
+                    px = max(cx1 + pad_x, min(cx2 - pad_x - im.size[0], px))
+                    py = min(cy2 - pad_y - im.size[1], max(cy1 + pad_y, curr_y))
                     if px + im.size[0] > cx2 - 8:
-                        raise RuntimeError(f"[06_maxwell_table] Cell overflow r={r_idx} c={c_idx}: {px+im.size[0]} > {cx2-8}")
+                        raise RuntimeError(f"[{fig_id}] Cell overflow r={r_idx} c={c_idx}: {px+im.size[0]} > {cx2-8}")
                     b.text_img.alpha_composite(im, (px, py))
                     tbox = [px, py, px + im.size[0], py + im.size[1]]
-                    role = "label"
                     b.text_boxes.append((lbl_txt, tuple(tbox)))
-                    b.text_box_meta.append({"label": lbl_txt, "box": tbox, "role": role, "font_px": int(fpx)})
+                    b.text_box_meta.append({"label": lbl_txt, "box": tbox, "role": "label", "font_px": int(fpx)})
                     cell_checks.append({
                         "row": r_idx,
                         "col": c_idx,
+                        "role": "label",
                         "cell_box": cell_box,
                         "text_box": tbox,
                         "font_px": int(fpx),
                         "label": lbl_txt[:36],
                     })
-                    curr_y += im.size[1] + line_gap
+                    curr_y += im.size[1]
 
     b.extra_meta.update({
         "is_table": True,
-        "table_part_index": 1,
+        "table_part_index": part_idx,
         "repeats_header": True,
         "split_on_row_boundary": True,
+        "table_natural_align": True,
         "cell_checks": cell_checks,
     })
 
-    b.save(output_dir / "06_maxwell_table.png", max_geom_text_overlap_px=12)
+    b.save(output_dir / f"{fig_id}.png", max_geom_text_overlap_px=12)
+
+
+def generate_06_maxwell_table(output_dir: Path):
+    W = CANVAS_W
+    x_outer_l, x_outer_r = 48, W - 48
+    # Balanced columns scaled cleanly for +60% table typography (>=38.0pt) with horizontal jitter slack
+    col_bounds = [
+        (x_outer_l, 1080),
+        (1080, 1800),
+        (1800, x_outer_r),
+    ]
+
+    # +60% over old 194/202/150/160 -> 310 (38.73pt >= 38.0pt), 323 (40.35pt), 240 (29.98pt >= 28.8pt), 256 (31.98pt)
+    tbl_font_px = int(RULES_LOCK["images"].get("table_font_px", 310))
+    tbl_sub_px = int(RULES_LOCK["images"].get("table_sub_font_px", 240))
+    tbl_hdr_px = int(RULES_LOCK["images"].get("table_hdr_font_px", 323))
+    tbl_note_px = int(RULES_LOCK["images"].get("table_note_font_px", 256))
+
+    f_cell = ImageFont.truetype(str(FONT_PATH), tbl_font_px)
+    f_sub = ImageFont.truetype(str(FONT_PATH), tbl_sub_px)
+    f_hdr = ImageFont.truetype(str(FONT_PATH), tbl_hdr_px)
+    f_note = ImageFont.truetype(str(FONT_PATH), tbl_note_px)
+
+    hdr_row = {
+        "is_header": True,
+        "cells": [
+            {"align": "center", "items": ["Интеграль-", "ная ф-ма"], "font": f_hdr},
+            {"align": "center", "items": ["Диф.", "ф-ма"], "font": f_hdr},
+            {"align": "center", "items": ["Физич.", "смысл"], "font": f_hdr},
+        ],
+    }
+
+    part1_rows = [
+        hdr_row,
+        {
+            "is_header": False,
+            "cells": [
+                {"align": "left", "items": ["{sym:oint}_l {vec:E} dl =", ("expr", ["-", ("frac", "∂", "∂t"), "(∫_S {vec:B} dS)"])]},
+                {"align": "left", "items": ["rot {vec:E} =", ("expr", ["-", ("frac", "∂{vec:B}", "∂t")])]},
+                {"align": "wrap", "text": "rot*_{(OR)} мат. операция, кот. показывает что под rot описывает ВП. Если меняется МП, то появл. ВЭП."},
+            ],
+        },
+        {
+            "is_header": False,
+            "cells": [
+                {
+                    "align": "left",
+                    "items": [
+                        "{sym:oint}_l {vec:H} dl =",
+                        ("expr", ["∫_S({vec:j}+", ("frac", "∂{vec:D}", "∂t"), ")d{vec:S}"]),
+                        {"note_row": [("МП", 105), ("ЭП", 515)]},
+                        ("expr", ["H = ", ("frac", "B", "µµ_0"), ";"]),
+                        "D = {sym:epsilon}{sym:epsilon}_0 E",
+                    ],
+                },
+                {"align": "left", "items": ["rot {vec:H} =", ("expr", ["{vec:j} + ", ("frac", "∂{vec:D}", "∂t")])]},
+                {"align": "wrap", "text": "ВМП порождается либо ЭТ, либо ПЭП (пер. ЭП)"},
+            ],
+        },
+    ]
+
+    part2_rows = [
+        hdr_row,
+        {
+            "is_header": False,
+            "cells": [
+                {"align": "left", "items": ["{sym:oint} {vec:D} d{vec:S} =", "∫ {sym:rho} dV"]},
+                {"align": "left", "items": ["div {vec:D} = {sym:rho}", "({sym:rho} - пл.", "эз)."]},
+                {"align": "wrap", "text": "ЭП рождается ЭЗ."},
+            ],
+        },
+        {
+            "is_header": False,
+            "cells": [
+                {"align": "left", "items": ["{sym:oint} {vec:B} d{vec:S} = 0"]},
+                {"align": "left", "items": ["div {vec:B} = 0."]},
+                {"align": "wrap", "text": "У МП нет МЗ. МП всегда вихревое."},
+            ],
+        },
+    ]
+
+    # Clean stale single-part table files if present
+    for stale_ext in (".png", ".json"):
+        stale_p = output_dir / f"06_maxwell_table{stale_ext}"
+        if stale_p.exists():
+            stale_p.unlink()
+
+    _render_maxwell_table_part(output_dir, 1, part1_rows, col_bounds, f_cell, f_sub, f_note)
+    _render_maxwell_table_part(output_dir, 2, part2_rows, col_bounds, f_cell, f_sub, f_note)
 
 
 def generate_all(attempt_n=11, output_dir=None):

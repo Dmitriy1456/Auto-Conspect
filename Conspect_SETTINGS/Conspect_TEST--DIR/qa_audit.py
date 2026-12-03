@@ -4,6 +4,7 @@ import json
 import math
 import os
 import re
+import statistics
 import sys
 import xml.etree.ElementTree as ET
 import zipfile
@@ -146,6 +147,8 @@ def _extract_pdf_context(doc, img_dir):
     pages_ctx = []
     space_gaps = []
     all_visual_lines_txt = []
+    by_size = stroke_audit._match_img_meta_map(Path(img_dir)) if img_dir and Path(img_dir).exists() else {}
+    used_table_imgs = set()
 
     for pi, page in enumerate(doc):
         all_imgs = page.get_image_info()
@@ -284,6 +287,18 @@ def _extract_pdf_context(doc, img_dir):
             # Centered lines sit far to the right of max left drift (42.5 + 4.5mm = 55.3 pt)
             ln["is_centered"] = (ln["bbox"][0] > 75.0)
 
+        table_visual_lines = 0
+        for im in large_imgs:
+            w_px, h_px = int(im.get("width", 0)), int(im.get("height", 0))
+            cands = by_size.get((w_px, h_px), [])
+            matched = next((c for c in cands if c["name"] not in used_table_imgs), cands[0] if cands else None)
+            if matched and matched.get("meta"):
+                used_table_imgs.add(matched["name"])
+                extra = matched["meta"].get("extra", {})
+                if extra.get("is_table"):
+                    y_bands = {int(c["text_box"][1] // 80) for c in extra.get("cell_checks", []) if c.get("role") != "annotation"}
+                    table_visual_lines += len(y_bands)
+
         pages_ctx.append({
             "page_num": pi + 1,
             "page": page,
@@ -293,6 +308,7 @@ def _extract_pdf_context(doc, img_dir):
             "inline_imgs": inline_imgs,
             "text_lines": text_lines,
             "visual_lines": visual_lines,
+            "table_visual_lines": table_visual_lines,
             "all_lines": all_lines,
             "spans": page_spans,
             "chars": page_chars,
@@ -350,8 +366,9 @@ def check_D03(ctx):
     min_lines = int(RULES_LOCK["qa"]["min_lines_per_page"])
     bad = []
     for pc in ctx["pages"]:
-        if len(pc["visual_lines"]) < min_lines:
-            bad.append(f"стр. {pc['page_num']}: {len(pc['visual_lines'])} строк (< {min_lines})")
+        eff_lines = len(pc["visual_lines"]) + int(pc.get("table_visual_lines", 0))
+        if eff_lines < min_lines:
+            bad.append(f"стр. {pc['page_num']}: {eff_lines} строк (< {min_lines})")
     return ("PASS", "") if not bad else ("FAIL", "; ".join(bad))
 
 
@@ -1160,8 +1177,10 @@ def check_D35(ctx, img_dir):
 
 
 def check_D36(ctx, img_dir):
-    """D36: Tables & value/brace blocks (no cell clipping/overflow, >= 24pt text, StrokeEngine borders & braces)."""
-    min_lbl = float(RULES_LOCK["images"]["diagram_label_min_pt"])
+    """D36: Tables & value/brace blocks (no cell clipping/overflow, >=38pt table text, natural cell alignment, StrokeEngine borders & braces)."""
+    table_min_pt = float(RULES_LOCK["images"].get("table_cell_min_pt", 38.0))
+    table_sub_min_pt = float(RULES_LOCK["images"].get("table_sub_min_pt", 28.8))
+    min_x_std = float(RULES_LOCK.get("humanize", {}).get("table", {}).get("min_x_offset_std_px", 6.0))
     bad = []
     by_size = stroke_audit._match_img_meta_map(Path(img_dir))
     used = set()
@@ -1184,6 +1203,7 @@ def check_D36(ctx, img_dir):
             if extra.get("is_table"):
                 if pdf_w < float(RULES_LOCK["images"]["insert_width_pt"]) * 0.98:
                     bad.append(f"стр. {pc['page_num']} {matched['name']}: таблица не на 100% ширины ({pdf_w:.1f}pt)")
+                dxs = []
                 for cell in extra.get("cell_checks", []):
                     cb = cell["cell_box"]
                     tb = cell["text_box"]
@@ -1191,8 +1211,18 @@ def check_D36(ctx, img_dir):
                         bad.append(f"{matched['name']}: переполнение ячейки {cell.get('label','')!r} {tb} вне {cb}")
                     if cell.get("font_px"):
                         pt_sz = float(cell["font_px"]) / eff_sc
-                        if pt_sz < min_lbl:
-                            bad.append(f"{matched['name']}: шрифт ячейки {pt_sz:.1f}pt < {min_lbl}pt")
+                        req_pt = table_sub_min_pt if cell.get("role") == "annotation" else table_min_pt
+                        if pt_sz < req_pt:
+                            bad.append(f"{matched['name']}: шрифт ячейки {pt_sz:.1f}pt < {req_pt}pt")
+                    h_slack = (cb[2] - cb[0]) - (tb[2] - tb[0])
+                    if h_slack >= 60:
+                        dxs.append(float(tb[0] - cb[0]))
+                if len(dxs) >= 6:
+                    x_std = statistics.pstdev(dxs)
+                    if x_std < min_x_std:
+                        bad.append(
+                            f"{matched['name']}: механическое выравнивание ячеек (std dx={x_std:.1f}px < {min_x_std}px)"
+                        )
                 part_idx = int(extra.get("table_part_index", 1))
                 if part_idx > 1:
                     if not extra.get("repeats_header"):
@@ -1298,7 +1328,9 @@ def audit_attempt(attempt_n=5, render_dir=None):
         max_y = max(b[3] for b in all_b) if all_b else 0.0
         bot_mm = (p_h - max_y) / 72.0 * 25.4
         fill = (max_y - min_y) / usable_h if all_b else 0.0
-        print(f"  стр. {pc['page_num']:2d} | max_y={max_y:5.1f} pt | bot_margin={bot_mm:5.1f} mm | fill={fill:.2f} | lines={len(pc['visual_lines'])}")
+        tbl_v = int(pc.get("table_visual_lines", 0))
+        ln_str = f"{len(pc['visual_lines'])}" if not tbl_v else f"{len(pc['visual_lines'])}(+tbl={tbl_v})"
+        print(f"  стр. {pc['page_num']:2d} | max_y={max_y:5.1f} pt | bot_margin={bot_mm:5.1f} mm | fill={fill:.2f} | lines={ln_str}")
 
     print(f"\nРучная проверка (визуальная инспекция QA-субагентом):")
     print(f"  - D12 (читаемость зачёркнутых слов): стр. 1, 7 (или страницы с trace_strike_*.png)")
