@@ -1,0 +1,25 @@
+# Auto_Conspect V2 User Settings
+# Version: 2.0.0 | Date: 2026-12-08
+# Optional overrides can be placed in Conspect_SETTINGS/Conspect_USER_SETTINGS.txt
+
+HUMANIZE_LEVEL = 0.6
+BASE_SEED = 20260404
+
+# Font & Grid (BOCHKAS_Pro_VF.ttf @ wght=500 on 5x5 mm B5 grid)
+FONT_WEIGHT = 500
+FONT_SIZE_PT = 33.0
+CELL_MM = 5.0
+MAX_EMPTY_PCT = 10.0
+
+# 300 DPI calibrated stroke widths matching BOCHKAS_Pro_VF wght=500 (~1.38-1.42 pt)
+STROKE_MAIN_PT = 1.38
+STROKE_AUX_PT = 1.06
+STROKE_BOLD_PT = 1.58
+STROKE_MIN_PT = 1.24
+STROKE_AUX_MIN_PT = 0.90
+STROKE_PRINT_MIN_PT = 0.90
+
+# Pressure profile limits
+PRESSURE_START_BOOST = 0.055
+PRESSURE_END_TAPER = 0.10
+PRESSURE_SLOW_MOD = 0.035

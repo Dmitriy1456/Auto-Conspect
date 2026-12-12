@@ -1,0 +1,608 @@
+{
+  "attempt": 14,
+  "grid": {
+    "cell_mm": 5.0,
+    "cols": 29,
+    "rows": 40,
+    "margin_left_cells": 2,
+    "margin_right_cells": 1,
+    "margin_top_cells": 2,
+    "max_content_row": 39
+  },
+  "placements": [
+    {
+      "id": "b01_title",
+      "kind": "title",
+      "page": 1,
+      "col": 2,
+      "row": 2,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b02_h1_mech",
+      "kind": "heading",
+      "page": 1,
+      "col": 2,
+      "row": 5,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b03_p_exc",
+      "kind": "paragraph",
+      "page": 1,
+      "col": 2,
+      "row": 7,
+      "w_cells": 26,
+      "h_cells": 8
+    },
+    {
+      "id": "b04_p_eq",
+      "kind": "paragraph",
+      "page": 1,
+      "col": 2,
+      "row": 15,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b05_p_prop",
+      "kind": "paragraph",
+      "page": 1,
+      "col": 2,
+      "row": 21,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b06_h2_elastic",
+      "kind": "paragraph",
+      "page": 1,
+      "col": 2,
+      "row": 26,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b07_p_long_p1",
+      "kind": "paragraph",
+      "page": 1,
+      "col": 2,
+      "row": 32,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b07_p_long_p2",
+      "kind": "paragraph",
+      "page": 2,
+      "col": 2,
+      "row": 2,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b08_p_trans",
+      "kind": "paragraph",
+      "page": 2,
+      "col": 2,
+      "row": 4,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b09_p_speed_intro",
+      "kind": "paragraph",
+      "page": 2,
+      "col": 2,
+      "row": 10,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b10a_v_long",
+      "kind": "formula",
+      "page": 2,
+      "col": 2,
+      "row": 14,
+      "w_cells": 13,
+      "h_cells": 6
+    },
+    {
+      "id": "b10b_v_trans",
+      "kind": "formula",
+      "page": 2,
+      "col": 15,
+      "row": 14,
+      "w_cells": 13,
+      "h_cells": 6
+    },
+    {
+      "id": "b11_p_front",
+      "kind": "paragraph",
+      "page": 2,
+      "col": 2,
+      "row": 20,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b12_p_surf",
+      "kind": "paragraph",
+      "page": 2,
+      "col": 2,
+      "row": 26,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b13_p_planes",
+      "kind": "paragraph",
+      "page": 2,
+      "col": 2,
+      "row": 30,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b14_diag_wave_fronts",
+      "kind": "diagram",
+      "page": 3,
+      "col": 2,
+      "row": 2,
+      "w_cells": 26,
+      "h_cells": 10
+    },
+    {
+      "id": "b15_h3_eq",
+      "kind": "heading",
+      "page": 3,
+      "col": 2,
+      "row": 13,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b16_p_traveling",
+      "kind": "paragraph",
+      "page": 3,
+      "col": 2,
+      "row": 15,
+      "w_cells": 26,
+      "h_cells": 8
+    },
+    {
+      "id": "b17_p_eq_def",
+      "kind": "paragraph",
+      "page": 3,
+      "col": 2,
+      "row": 23,
+      "w_cells": 26,
+      "h_cells": 8
+    },
+    {
+      "id": "b18_diag_wave_profile",
+      "kind": "diagram",
+      "page": 3,
+      "col": 2,
+      "row": 31,
+      "w_cells": 10,
+      "h_cells": 8
+    },
+    {
+      "id": "b22_f_wave_box1",
+      "kind": "formula",
+      "page": 3,
+      "col": 12,
+      "row": 31,
+      "w_cells": 16,
+      "h_cells": 5
+    },
+    {
+      "id": "b23_p_legend_A",
+      "kind": "paragraph",
+      "page": 3,
+      "col": 12,
+      "row": 37,
+      "w_cells": 16,
+      "h_cells": 2
+    },
+    {
+      "id": "b19_p_lam_def",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 2,
+      "w_cells": 11,
+      "h_cells": 2
+    },
+    {
+      "id": "b20_p_lam_vT",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 4,
+      "w_cells": 11,
+      "h_cells": 2
+    },
+    {
+      "id": "b21_p_k_def",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 6,
+      "w_cells": 11,
+      "h_cells": 5
+    },
+    {
+      "id": "b24_p_legend_w",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 13,
+      "row": 2,
+      "w_cells": 15,
+      "h_cells": 2
+    },
+    {
+      "id": "b25_p_legend_v",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 13,
+      "row": 4,
+      "w_cells": 15,
+      "h_cells": 2
+    },
+    {
+      "id": "b26_p_legend_ph",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 13,
+      "row": 6,
+      "w_cells": 15,
+      "h_cells": 3
+    },
+    {
+      "id": "b27_p_xi_meaning",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 11,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b28_f_wave_box2",
+      "kind": "formula",
+      "page": 4,
+      "col": 2,
+      "row": 15,
+      "w_cells": 26,
+      "h_cells": 5
+    },
+    {
+      "id": "b29_h_diffeq",
+      "kind": "heading",
+      "page": 4,
+      "col": 2,
+      "row": 20,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b30_f_diffeq_box",
+      "kind": "formula",
+      "page": 4,
+      "col": 2,
+      "row": 22,
+      "w_cells": 26,
+      "h_cells": 7
+    },
+    {
+      "id": "b31_h4_phase",
+      "kind": "heading",
+      "page": 4,
+      "col": 2,
+      "row": 29,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b32_p_fix_phase",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 31,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b33_p_ph1",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 33,
+      "w_cells": 16,
+      "h_cells": 3
+    },
+    {
+      "id": "b34_p_ph2",
+      "kind": "paragraph",
+      "page": 4,
+      "col": 2,
+      "row": 36,
+      "w_cells": 16,
+      "h_cells": 3
+    },
+    {
+      "id": "b36_f_v_wk",
+      "kind": "formula",
+      "page": 4,
+      "col": 18,
+      "row": 33,
+      "w_cells": 10,
+      "h_cells": 5
+    },
+    {
+      "id": "b35_p_ph3",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 2,
+      "w_cells": 26,
+      "h_cells": 3
+    },
+    {
+      "id": "b37_p_disp_def",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 5,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b38_p_nodisp",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 11,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b39_p_disp_v",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 15,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b40_h_group",
+      "kind": "heading",
+      "page": 5,
+      "col": 2,
+      "row": 22,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b41_f_vg_box",
+      "kind": "formula",
+      "page": 5,
+      "col": 2,
+      "row": 24,
+      "w_cells": 26,
+      "h_cells": 5
+    },
+    {
+      "id": "b42_p_vg1",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 29,
+      "w_cells": 26,
+      "h_cells": 3
+    },
+    {
+      "id": "b43_p_vg2",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 32,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b44_p_vg3",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 34,
+      "w_cells": 26,
+      "h_cells": 3
+    },
+    {
+      "id": "b45_p_vg4",
+      "kind": "paragraph",
+      "page": 5,
+      "col": 2,
+      "row": 37,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b46_h5_interf",
+      "kind": "heading",
+      "page": 6,
+      "col": 2,
+      "row": 2,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b47_p_coh_def",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 2,
+      "row": 4,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b48_p_coh_waves",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 2,
+      "row": 10,
+      "w_cells": 26,
+      "h_cells": 6
+    },
+    {
+      "id": "b49a_p_x1",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 2,
+      "row": 16,
+      "w_cells": 14,
+      "h_cells": 2
+    },
+    {
+      "id": "b49b_p_x2",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 16,
+      "row": 16,
+      "w_cells": 12,
+      "h_cells": 2
+    },
+    {
+      "id": "b50_p_tcos",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 2,
+      "row": 18,
+      "w_cells": 26,
+      "h_cells": 2
+    },
+    {
+      "id": "b51_p_interf_intro",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 2,
+      "row": 20,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b52_diag_interference",
+      "kind": "diagram",
+      "page": 6,
+      "col": 2,
+      "row": 24,
+      "w_cells": 26,
+      "h_cells": 10
+    },
+    {
+      "id": "b53_p_standing_intro_p1",
+      "kind": "paragraph",
+      "page": 6,
+      "col": 2,
+      "row": 34,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b53_p_standing_intro_p2",
+      "kind": "paragraph",
+      "page": 7,
+      "col": 2,
+      "row": 2,
+      "w_cells": 26,
+      "h_cells": 4
+    },
+    {
+      "id": "b54_diag_standing",
+      "kind": "diagram",
+      "page": 7,
+      "col": 2,
+      "row": 6,
+      "w_cells": 9,
+      "h_cells": 5
+    },
+    {
+      "id": "b55_p_xi1",
+      "kind": "paragraph",
+      "page": 7,
+      "col": 12,
+      "row": 6,
+      "w_cells": 16,
+      "h_cells": 2
+    },
+    {
+      "id": "b56_p_xi2",
+      "kind": "paragraph",
+      "page": 7,
+      "col": 12,
+      "row": 8,
+      "w_cells": 16,
+      "h_cells": 2
+    },
+    {
+      "id": "b57_f_xi_res",
+      "kind": "formula",
+      "page": 7,
+      "col": 2,
+      "row": 11,
+      "w_cells": 26,
+      "h_cells": 5
+    },
+    {
+      "id": "b58_p_amp_def",
+      "kind": "paragraph",
+      "page": 7,
+      "col": 2,
+      "row": 16,
+      "w_cells": 26,
+      "h_cells": 3
+    },
+    {
+      "id": "b59_f_xpuch",
+      "kind": "formula",
+      "page": 7,
+      "col": 2,
+      "row": 20,
+      "w_cells": 13,
+      "h_cells": 5
+    },
+    {
+      "id": "b59b_p_puch_note",
+      "kind": "paragraph",
+      "page": 7,
+      "col": 15,
+      "row": 20,
+      "w_cells": 13,
+      "h_cells": 4
+    },
+    {
+      "id": "b60_f_xuz",
+      "kind": "formula",
+      "page": 7,
+      "col": 2,
+      "row": 26,
+      "w_cells": 15,
+      "h_cells": 5
+    },
+    {
+      "id": "b60b_p_uz_note",
+      "kind": "paragraph",
+      "page": 7,
+      "col": 17,
+      "row": 26,
+      "w_cells": 11,
+      "h_cells": 4
+    }
+  ]
+}

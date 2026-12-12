@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "font_file": "BOCHKAS_Pro_VF.ttf",
+  "sha256": "029a41b5d22e1c19",
+  "weight_target": 500,
+  "stroke_p50_pt_at_34pt_300dpi": 1.425,
+  "stroke_p50_pt_at_33pt_300dpi": 1.38,
+  "opentype_features_enabled": [
+    "calt",
+    "liga",
+    "kern"
+  ],
+  "total_glyphs_mapped": 481,
+  "note": "BOCHKAS_Pro_VF natively supports Cyrillic, Latin, Greek, and math symbols. Legacy bold PNG symbol bank removed; all strokes use calibrated StrokeEngine matching weight 500.",
+  "supported_chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ¡¢£¤¥¦§¨©«¬­®¯°±²³´µ¶·¸¹»¼½¾¿Å×÷ƒˆ˜̀́̂̃̄̆̇̈ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρςστυφχψωϑϕϖϰϱϵЁЄІЇЎАБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдежзийклмнопрстуфхцчшщъыьэюяёєіїўҐґᵢ    ​‐‑‒–—―‘’‚“”„†‡•‣… ‰′″‴‹›⁄⁰ⁱ⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿ₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜ€₴₸₽₿⃗ℂ℃℉ℏℓℕ№ℚℝ™ℤΩÅ⅓⅔⅛←↑→↓↔↕↖↗↘↙↦⇄⇌⇐⇑⇒⇓⇔⇕∀∂∃∄∅∆∇∈∉∋∌∎∏∑−∓∖∗∘∙√∛∜∝∞∟∠∥∦∧∨∩∪∫∬∭∮∴∵∶∼≃≅≈≉≔≠≡≢≤≥≪≫⊂⊃⊄⊅⊆⊇⊈⊉⊕⊖⊗⊙⊢⊤⊥⊨⋂⋃⋅⌈⌉⌊⌋□▪△▽◇○◦★☆✓✗⟨⟩⟵⟶⟷⟸⟹⟺⩽⩾ⱼ"
+}

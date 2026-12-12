@@ -1,0 +1,704 @@
+[
+  {
+    "id": "b01_title",
+    "kind": "title",
+    "text": "Механические волны.",
+    "col": 2,
+    "w_cells": 26,
+    "align": "center",
+    "font_size_pt": 36.0,
+    "center_underline": true,
+    "keep_with_next": true,
+    "gap_after": 1
+  },
+  {
+    "id": "b02_h1_mech",
+    "kind": "heading",
+    "text": "• Механизм образования. Виды волн:",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b03_p_exc",
+    "kind": "paragraph",
+    "text": "- Если в к.-л. месте упругой среды возбудить колеб. её частиц, оно будет распрост-ся от частицы к частице.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b04_p_eq",
+    "kind": "paragraph",
+    "text": "- При распрост-и волны частицы колеб. около своих положений равновесия.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b05_p_prop",
+    "kind": "paragraph",
+    "text": "- Основное св-во всех волн: перенос «E» без переноса {s:среды} вещ-ва.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 1
+  },
+  {
+    "id": "b06_h2_elastic",
+    "kind": "paragraph",
+    "text": "• Упругие волны — механические возмущения, распрост-ся в упругой среде.",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "b07_p_long",
+    "kind": "paragraph",
+    "text": "- Продольные — напр-е распространения волны совпадает со смещением частиц среды (при дефор-ях сжатия / раст.).",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b08_p_trans",
+    "kind": "paragraph",
+    "text": "- Поперечные — смещение частиц среды ⊥ напр-ю распрост. волны (при деф. сдвига).",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b09_p_speed_intro",
+    "kind": "paragraph",
+    "text": "• Скорость распрост-я волнового процесса зависит от плотности среды:",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "row_01_speeds",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b10a_v_long",
+        "kind": "formula",
+        "expr": "- v = {sqrtfrac:E|ρ}  (прод.)",
+        "col": 2,
+        "w_cells": 13,
+        "align": "center",
+        "font_size_pt": 31.0,
+        "min_h_cells": 6,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b10b_v_trans",
+        "kind": "formula",
+        "expr": "- v = {sqrtfrac:G|ρ}  (попер.)",
+        "col": 15,
+        "w_cells": 13,
+        "align": "center",
+        "font_size_pt": 31.0,
+        "min_h_cells": 6,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "b11_p_front",
+    "kind": "paragraph",
+    "text": "• Геометрическое место точек, до которого доходит колеб. в момент t, называется волновым фронтом.",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "b12_p_surf",
+    "kind": "paragraph",
+    "text": "• Геом. место точек, колеб-ся в одной фазе, называют волновой повер-ю.",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "b13_p_planes",
+    "kind": "paragraph",
+    "text": "- В простейшем случае они предст. совокупность плоск. ∥ друг другу или концентрических сфер.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b14_diag_wave_fronts",
+    "kind": "diagram",
+    "builder": "diag_01_wave_fronts",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 1
+  },
+  {
+    "id": "b15_h3_eq",
+    "kind": "heading",
+    "text": "• Уравнение волны:",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b16_p_traveling",
+    "kind": "paragraph",
+    "text": "- Волны, которые переносят с собой «E», называются бегущими. (Колич-но характеризуется вектором плотности потока).",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b17_p_eq_def",
+    "kind": "paragraph",
+    "text": "- Урав. бегущей волны назыв. ур-е, позвол. определить смещение любой т. среды с некот. коорд. в любой момент врем.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "row_02a_wave_plot_and_box",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b18_diag_wave_profile",
+        "kind": "diagram",
+        "builder": "diag_02_wave_profile",
+        "col": 2,
+        "w_cells": 10,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b22_f_wave_box1",
+        "kind": "formula",
+        "expr": "* ξ(x_{1}, t) = A cos ω(t - {frac:x|v})",
+        "col": 12,
+        "w_cells": 16,
+        "boxed": true,
+        "align": "center",
+        "font_size_pt": 29.0,
+        "min_h_cells": 5,
+        "gap_after": 1
+      },
+      {
+        "id": "b23_p_legend_A",
+        "kind": "paragraph",
+        "text": "A — амплитуда",
+        "col": 12,
+        "w_cells": 16,
+        "hanging_indent_mm": 2.0,
+        "font_size_pt": 28.0,
+        "left_drift_mm_max": 0.6,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "row_02b_wave_legends",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b19_p_lam_def",
+        "kind": "paragraph",
+        "text": "λ — длина волны",
+        "col": 2,
+        "w_cells": 11,
+        "font_size_pt": 28.5,
+        "left_drift_mm_max": 0.5,
+        "gap_after": 0
+      },
+      {
+        "id": "b20_p_lam_vT",
+        "kind": "paragraph",
+        "text": "{u:λ = v · T}",
+        "col": 2,
+        "w_cells": 11,
+        "font_size_pt": 29.0,
+        "left_drift_mm_max": 0.5,
+        "gap_after": 0
+      },
+      {
+        "id": "b21_p_k_def",
+        "kind": "paragraph",
+        "text": "k = {frac:2π|λ} — волн. число ({frac:ω|v})",
+        "col": 2,
+        "w_cells": 11,
+        "font_size_pt": 28.0,
+        "line_cells": 2.5,
+        "left_drift_mm_max": 0.4,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b24_p_legend_w",
+        "kind": "paragraph",
+        "text": "ω — цикл. частота (2πν)",
+        "col": 13,
+        "w_cells": 15,
+        "font_size_pt": 28.5,
+        "left_drift_mm_max": 0.5,
+        "gap_after": 0
+      },
+      {
+        "id": "b25_p_legend_v",
+        "kind": "paragraph",
+        "text": "v — скорость расп. волны",
+        "col": 13,
+        "w_cells": 15,
+        "font_size_pt": 28.5,
+        "left_drift_mm_max": 0.5,
+        "gap_after": 0
+      },
+      {
+        "id": "b26_p_legend_ph",
+        "kind": "paragraph",
+        "text": "ω(t - {frac:x|v}) — фаза волны",
+        "col": 13,
+        "w_cells": 15,
+        "font_size_pt": 28.5,
+        "line_cells": 2.5,
+        "left_drift_mm_max": 0.4,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "b27_p_xi_meaning",
+    "kind": "paragraph",
+    "text": "* ξ(x_{1}, t) — смещение т. среды за время t, за которое волна распрост. на x_{1}.",
+    "col": 2,
+    "w_cells": 26,
+    "font_size_pt": 29.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b28_f_wave_box2",
+    "kind": "formula",
+    "expr": "* ξ(x_{1}, t) = A·cos ω(t - {frac:xk|ω}) = A·cos(ωt - kx)",
+    "col": 2,
+    "w_cells": 26,
+    "boxed": true,
+    "align": "center",
+    "font_size_pt": 30.0,
+    "min_h_cells": 5,
+    "gap_after": 0
+  },
+  {
+    "id": "b29_h_diffeq",
+    "kind": "heading",
+    "text": "- Диффер-е уравнение плоской волны:",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b30_f_diffeq_box",
+    "kind": "formula",
+    "expr": "{frac:∂^{2}ξ|∂x^{2}} + {frac:∂^{2}ξ|∂y^{2}} + {frac:∂^{2}ξ|∂z^{2}} = {frac:1|v^{2}} · {frac:∂^{2}ξ|∂t^{2}}",
+    "underbrace_target": "{frac:∂^{2}ξ|∂x^{2}} + {frac:∂^{2}ξ|∂y^{2}} + {frac:∂^{2}ξ|∂z^{2}}",
+    "underbrace_label": "Δξ",
+    "col": 2,
+    "w_cells": 26,
+    "boxed": true,
+    "align": "center",
+    "font_size_pt": 29.5,
+    "min_h_cells": 7,
+    "gap_after": 0
+  },
+  {
+    "id": "b31_h4_phase",
+    "kind": "heading",
+    "text": "• Фазовая скорость. Дисперсия волн.",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b32_p_fix_phase",
+    "kind": "paragraph",
+    "text": "- Зафиксируем к.-л. значение фазы:",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "row_02b_phase_deriv",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b33_p_ph1",
+        "kind": "paragraph",
+        "text": "• ω(t - {frac:x|v}) = const",
+        "col": 2,
+        "w_cells": 16,
+        "hanging_indent_mm": 4.0,
+        "font_size_pt": 31.0,
+        "line_cells": 2.5,
+        "gap_after": 0
+      },
+      {
+        "id": "b34_p_ph2",
+        "kind": "paragraph",
+        "text": "• dt - {frac:dx|v} = 0",
+        "col": 2,
+        "w_cells": 16,
+        "hanging_indent_mm": 4.0,
+        "font_size_pt": 31.0,
+        "line_cells": 2.5,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b36_f_v_wk",
+        "kind": "formula",
+        "expr": "v = {frac:ω|k}",
+        "col": 18,
+        "w_cells": 10,
+        "boxed": true,
+        "align": "center",
+        "font_size_pt": 32.0,
+        "min_h_cells": 5,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "b35_p_ph3",
+    "kind": "paragraph",
+    "text": "• v = {frac:dx|dt} — ск. перемещения фазы волны.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "font_size_pt": 29.0,
+    "line_cells": 2.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b37_p_disp_def",
+    "kind": "paragraph",
+    "text": "{u:Диспергирующей средой} называют среду, в которой могут распр. волны с дисперсией.",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "b38_p_nodisp",
+    "kind": "paragraph",
+    "text": "• Среда без дисперсии — электром.-ая (вакуум).",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "b39_p_disp_v",
+    "kind": "paragraph",
+    "text": "• Если среда обладает дисперсией, то фазовые скорости гармон. волн не одинаковы (зависит от ν и λ).",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 1
+  },
+  {
+    "id": "b40_h_group",
+    "kind": "heading",
+    "text": "• Групповая скорость:",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b41_f_vg_box",
+    "kind": "formula",
+    "expr": "* v_{г} = v_{ф} - λ · {frac:dv_{ф}|dλ}",
+    "col": 2,
+    "w_cells": 26,
+    "boxed": true,
+    "align": "center",
+    "font_size_pt": 32.0,
+    "min_h_cells": 5,
+    "gap_after": 0
+  },
+  {
+    "id": "b42_p_vg1",
+    "kind": "paragraph",
+    "text": "- Если {frac:dv_{ф}|dλ} > 0, то v_{г} < v_{ф} — норм. дисп.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.0,
+    "font_size_pt": 31.0,
+    "line_cells": 2.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b43_p_vg2",
+    "kind": "paragraph",
+    "text": "- Если наоборот — аномальная.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.0,
+    "gap_after": 0
+  },
+  {
+    "id": "b44_p_vg3",
+    "kind": "paragraph",
+    "text": "- Если {frac:dv_{ф}|dλ} = 0, то v_{г} = v_{ф} — отсутств.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.0,
+    "font_size_pt": 29.5,
+    "line_cells": 2.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b45_p_vg4",
+    "kind": "paragraph",
+    "text": "- Если v_{г} = 0 — стоячая волна.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.0,
+    "gap_after": 1
+  },
+  {
+    "id": "b46_h5_interf",
+    "kind": "heading",
+    "text": "• Интерференция волн. Стоячие волны.",
+    "col": 2,
+    "w_cells": 26,
+    "font_size_pt": 32.0,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b47_p_coh_def",
+    "kind": "paragraph",
+    "text": "- Когерентность — согласованное протекание неск-х колеб. или волновых процессов.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "b48_p_coh_waves",
+    "kind": "paragraph",
+    "text": "- {u:Волны}, обладающ. постоянством {s:фаз} разности фаз во времени и один. ν, называют {u:когерентными}.",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.5,
+    "gap_after": 0
+  },
+  {
+    "id": "row_02c_x1x2",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b49a_p_x1",
+        "kind": "paragraph",
+        "text": "* x_{1} = A_{1}·cos(ωt + φ_{01})",
+        "col": 2,
+        "w_cells": 14,
+        "hanging_indent_mm": 1.0,
+        "font_size_pt": 29.0,
+        "left_drift_mm_max": 0.4,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b49b_p_x2",
+        "kind": "paragraph",
+        "text": "x_{2} = A_{2}·cos(ωt + φ_{02})",
+        "col": 16,
+        "w_cells": 12,
+        "font_size_pt": 29.0,
+        "left_drift_mm_max": 0.4,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "b50_p_tcos",
+    "kind": "paragraph",
+    "text": "по т. cos: A^{2} = A_{1}^{2} + A_{2}^{2} + 2A_{1}A_{2}·cos Δφ_{0}",
+    "col": 2,
+    "w_cells": 26,
+    "hanging_indent_mm": 3.0,
+    "font_size_pt": 31.0,
+    "left_drift_mm_max": 0.8,
+    "gap_after": 0
+  },
+  {
+    "id": "b51_p_interf_intro",
+    "kind": "paragraph",
+    "text": "• При сложении когер. волн возникает явление {u:интерференции}:",
+    "col": 2,
+    "w_cells": 26,
+    "keep_with_next": true,
+    "gap_after": 0
+  },
+  {
+    "id": "b52_diag_interference",
+    "kind": "diagram",
+    "builder": "diag_03_interference",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "b53_p_standing_intro",
+    "kind": "paragraph",
+    "text": "- Возникновение стоячих волн: при наложении двух плоских волн одинак. частоты «ν» и A возникает колеб. процесс — стоячих волн.",
+    "col": 2,
+    "w_cells": 26,
+    "gap_after": 0
+  },
+  {
+    "id": "row_03_standing_wave",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b54_diag_standing",
+        "kind": "diagram",
+        "builder": "diag_04_standing_wave",
+        "col": 2,
+        "w_cells": 9,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b55_p_xi1",
+        "kind": "paragraph",
+        "text": "ξ_{1} = A·cos(ωt - kx + φ_{01})",
+        "col": 12,
+        "w_cells": 16,
+        "font_size_pt": 28.5,
+        "left_drift_mm_max": 0.6,
+        "gap_after": 0
+      },
+      {
+        "id": "b56_p_xi2",
+        "kind": "paragraph",
+        "text": "ξ_{2} = A·cos(ωt + kx + φ_{02})",
+        "col": 12,
+        "w_cells": 16,
+        "font_size_pt": 28.5,
+        "left_drift_mm_max": 0.6,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "b57_f_xi_res",
+    "kind": "formula",
+    "expr": "ξ_{рез} = 2A · cos {frac:2πx|λ} · cos ωt",
+    "col": 2,
+    "w_cells": 26,
+    "boxed": true,
+    "align": "center",
+    "font_size_pt": 32.0,
+    "min_h_cells": 5,
+    "gap_after": 0
+  },
+  {
+    "id": "b58_p_amp_def",
+    "kind": "paragraph",
+    "text": "A(x) = |2A · cos {frac:2πx|λ}| — ампл. стоячей волны.",
+    "col": 2,
+    "w_cells": 26,
+    "font_size_pt": 27.0,
+    "line_cells": 2.5,
+    "gap_after": 1
+  },
+  {
+    "id": "row_04a_antinodes",
+    "kind": "row_pair",
+    "gap_after": 1,
+    "left": [
+      {
+        "id": "b59_f_xpuch",
+        "kind": "formula",
+        "expr": "x_{пуч} = ± {frac:nλ|2}",
+        "col": 2,
+        "w_cells": 13,
+        "boxed": true,
+        "align": "center",
+        "font_size_pt": 31.5,
+        "min_h_cells": 5,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b59b_p_puch_note",
+        "kind": "paragraph",
+        "text": "— коорд. пучностей {math:(A_{max} = 2A,} {math:n = 0,1,2...)}",
+        "col": 15,
+        "w_cells": 13,
+        "font_size_pt": 27.0,
+        "left_drift_mm_max": 0.6,
+        "gap_after": 0
+      }
+    ]
+  },
+  {
+    "id": "row_04b_nodes",
+    "kind": "row_pair",
+    "gap_after": 0,
+    "left": [
+      {
+        "id": "b60_f_xuz",
+        "kind": "formula",
+        "expr": "x_{уз} = ± ({frac:1|2} + n)·{frac:λ|2}",
+        "col": 2,
+        "w_cells": 15,
+        "boxed": true,
+        "align": "center",
+        "font_size_pt": 30.0,
+        "min_h_cells": 5,
+        "gap_after": 0
+      }
+    ],
+    "right": [
+      {
+        "id": "b60b_p_uz_note",
+        "kind": "paragraph",
+        "text": "— коорд. узлов {math:(A = 0,} колеб. нет)",
+        "col": 17,
+        "w_cells": 11,
+        "font_size_pt": 27.0,
+        "left_drift_mm_max": 0.6,
+        "gap_after": 0
+      }
+    ]
+  }
+]

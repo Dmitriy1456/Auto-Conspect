@@ -1,0 +1,1382 @@
+{
+  "b01_title": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 36.0,
+    "hash": "d614e677e2bd8c2d",
+    "kind": "title",
+    "png": "b01_title.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b02_h1_mech": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.72
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "b60b53048c86a40d",
+    "kind": "heading",
+    "png": "b02_h1_mech.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b03_p_exc": {
+    "w_cells": 26,
+    "h_cells": 8,
+    "n_lines": 4,
+    "line_drifts_mm": [
+      0.72,
+      0.66,
+      1.12,
+      1.61
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "4cf930a4dfe9ffcf",
+    "kind": "paragraph",
+    "png": "b03_p_exc.png",
+    "px_size": [
+      1654,
+      591
+    ]
+  },
+  "b04_p_eq": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      1.05,
+      0.24,
+      0.64
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "8f8a4343666ccf30",
+    "kind": "paragraph",
+    "png": "b04_p_eq.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b05_p_prop": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.97,
+      2.16
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "6ae84d6f42b60f0a",
+    "kind": "paragraph",
+    "png": "b05_p_prop.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b06_h2_elastic": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.56,
+      0.3,
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "0b4bf6d0f4358172",
+    "kind": "paragraph",
+    "png": "b06_h2_elastic.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b07_p_long": {
+    "w_cells": 26,
+    "h_cells": 8,
+    "n_lines": 4,
+    "line_drifts_mm": [
+      0.27,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "42f046b6aa0bea05",
+    "kind": "paragraph",
+    "png": "b07_p_long.png",
+    "px_size": [
+      1654,
+      591
+    ]
+  },
+  "b08_p_trans": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      1.12,
+      1.1,
+      1.71
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "b3be16d022ae2132",
+    "kind": "paragraph",
+    "png": "b08_p_trans.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b09_p_speed_intro": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.22,
+      1.07
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "281fd77e5931ba03",
+    "kind": "paragraph",
+    "png": "b09_p_speed_intro.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b10a_v_long": {
+    "w_cells": 13,
+    "h_cells": 6,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.0,
+    "content_w_mm": 47.31,
+    "content_h_mm": 20.35,
+    "hash": "19e247bb36500a34",
+    "kind": "formula",
+    "png": "b10a_v_long.png",
+    "px_size": [
+      886,
+      472
+    ]
+  },
+  "b10b_v_trans": {
+    "w_cells": 13,
+    "h_cells": 6,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.0,
+    "content_w_mm": 52.59,
+    "content_h_mm": 20.35,
+    "hash": "5a1be3c402dbb046",
+    "kind": "formula",
+    "png": "b10b_v_trans.png",
+    "px_size": [
+      886,
+      472
+    ]
+  },
+  "b11_p_front": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.33,
+      1.19,
+      1.47
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "b84f10f71689790e",
+    "kind": "paragraph",
+    "png": "b11_p_front.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b12_p_surf": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.9,
+      1.3
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "9f4052fc2747fc70",
+    "kind": "paragraph",
+    "png": "b12_p_surf.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b13_p_planes": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.12,
+      0.69,
+      0.62
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "41d34ffbcb66ef7e",
+    "kind": "paragraph",
+    "png": "b13_p_planes.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b14_diag_wave_fronts": {
+    "w_cells": 26,
+    "h_cells": 10,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "n_lines": 5,
+    "hash": "8d3ba514bb5d9e60",
+    "kind": "diagram",
+    "png": "b14_diag_wave_fronts.png",
+    "px_size": [
+      1654,
+      709
+    ]
+  },
+  "b15_h3_eq": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.72
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "c0fbb64bfdb425f2",
+    "kind": "heading",
+    "png": "b15_h3_eq.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b16_p_traveling": {
+    "w_cells": 26,
+    "h_cells": 8,
+    "n_lines": 4,
+    "line_drifts_mm": [
+      0.0,
+      0.52,
+      1.47,
+      1.46
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "1f77d1f0c66687f5",
+    "kind": "paragraph",
+    "png": "b16_p_traveling.png",
+    "px_size": [
+      1654,
+      591
+    ]
+  },
+  "b17_p_eq_def": {
+    "w_cells": 26,
+    "h_cells": 8,
+    "n_lines": 4,
+    "line_drifts_mm": [
+      1.02,
+      1.05,
+      0.84,
+      1.04
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "f25305e9799af430",
+    "kind": "paragraph",
+    "png": "b17_p_eq_def.png",
+    "px_size": [
+      1654,
+      591
+    ]
+  },
+  "b18_diag_wave_profile": {
+    "w_cells": 10,
+    "h_cells": 8,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "n_lines": 4,
+    "hash": "b3771c5603b119a1",
+    "kind": "diagram",
+    "png": "b18_diag_wave_profile.png",
+    "px_size": [
+      709,
+      591
+    ]
+  },
+  "b22_f_wave_box1": {
+    "w_cells": 16,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.0,
+    "content_w_mm": 64.68,
+    "content_h_mm": 19.22,
+    "hash": "0e18328688cd1393",
+    "kind": "formula",
+    "png": "b22_f_wave_box1.png",
+    "px_size": [
+      1063,
+      413
+    ]
+  },
+  "b23_p_legend_A": {
+    "w_cells": 16,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.37
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.0,
+    "hash": "963be4a62f6495f2",
+    "kind": "paragraph",
+    "png": "b23_p_legend_A.png",
+    "px_size": [
+      1063,
+      236
+    ]
+  },
+  "b19_p_lam_def": {
+    "w_cells": 11,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.16
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.5,
+    "hash": "7d310cbb5d71bcc3",
+    "kind": "paragraph",
+    "png": "b19_p_lam_def.png",
+    "px_size": [
+      768,
+      236
+    ]
+  },
+  "b20_p_lam_vT": {
+    "w_cells": 11,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.02
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.0,
+    "hash": "fcb3cdea63171861",
+    "kind": "paragraph",
+    "png": "b20_p_lam_vT.png",
+    "px_size": [
+      768,
+      236
+    ]
+  },
+  "b21_p_k_def": {
+    "w_cells": 11,
+    "h_cells": 5,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.08,
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.0,
+    "hash": "ca6ba5a82d8f4336",
+    "kind": "paragraph",
+    "png": "b21_p_k_def.png",
+    "px_size": [
+      768,
+      413
+    ]
+  },
+  "b24_p_legend_w": {
+    "w_cells": 15,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.24
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.5,
+    "hash": "d90a8bcc2b985296",
+    "kind": "paragraph",
+    "png": "b24_p_legend_w.png",
+    "px_size": [
+      1004,
+      236
+    ]
+  },
+  "b25_p_legend_v": {
+    "w_cells": 15,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.22
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.5,
+    "hash": "e17d0451d616c5ed",
+    "kind": "paragraph",
+    "png": "b25_p_legend_v.png",
+    "px_size": [
+      1004,
+      236
+    ]
+  },
+  "b26_p_legend_ph": {
+    "w_cells": 15,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.18
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.5,
+    "hash": "a52cc169803291c6",
+    "kind": "paragraph",
+    "png": "b26_p_legend_ph.png",
+    "px_size": [
+      1004,
+      295
+    ]
+  },
+  "b27_p_xi_meaning": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.38,
+      0.75
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.5,
+    "hash": "80b8d878108bf467",
+    "kind": "paragraph",
+    "png": "b27_p_xi_meaning.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b28_f_wave_box2": {
+    "w_cells": 26,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 30.0,
+    "content_w_mm": 107.84,
+    "content_h_mm": 19.69,
+    "hash": "07a03306e85f48a6",
+    "kind": "formula",
+    "png": "b28_f_wave_box2.png",
+    "px_size": [
+      1654,
+      413
+    ]
+  },
+  "b29_h_diffeq": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.25
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "fca7df47a73c948e",
+    "kind": "heading",
+    "png": "b29_h_diffeq.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b30_f_diffeq_box": {
+    "w_cells": 26,
+    "h_cells": 7,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.5,
+    "content_w_mm": 72.49,
+    "content_h_mm": 28.86,
+    "hash": "e31806fb457dee1d",
+    "kind": "formula",
+    "png": "b30_f_diffeq_box.png",
+    "px_size": [
+      1654,
+      531
+    ]
+  },
+  "b31_h4_phase": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.5
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "0f180a23b9a407f6",
+    "kind": "heading",
+    "png": "b31_h4_phase.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b32_p_fix_phase": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.39
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "fd2b63563ea87080",
+    "kind": "paragraph",
+    "png": "b32_p_fix_phase.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b33_p_ph1": {
+    "w_cells": 16,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.87
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.0,
+    "hash": "c610d136f05449b3",
+    "kind": "paragraph",
+    "png": "b33_p_ph1.png",
+    "px_size": [
+      1063,
+      295
+    ]
+  },
+  "b34_p_ph2": {
+    "w_cells": 16,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.63
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.0,
+    "hash": "271fd2be1d67352c",
+    "kind": "paragraph",
+    "png": "b34_p_ph2.png",
+    "px_size": [
+      1063,
+      295
+    ]
+  },
+  "b36_f_v_wk": {
+    "w_cells": 10,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 32.0,
+    "content_w_mm": 23.25,
+    "content_h_mm": 20.63,
+    "hash": "e853e4b52ad0edcd",
+    "kind": "formula",
+    "png": "b36_f_v_wk.png",
+    "px_size": [
+      709,
+      413
+    ]
+  },
+  "b35_p_ph3": {
+    "w_cells": 26,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.72
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.0,
+    "hash": "d51f437f553bcae8",
+    "kind": "paragraph",
+    "png": "b35_p_ph3.png",
+    "px_size": [
+      1654,
+      295
+    ]
+  },
+  "b37_p_disp_def": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.45,
+      1.19,
+      1.33
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "726f7b83c8a66156",
+    "kind": "paragraph",
+    "png": "b37_p_disp_def.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b38_p_nodisp": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.27,
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "5659a85fc659db3d",
+    "kind": "paragraph",
+    "png": "b38_p_nodisp.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b39_p_disp_v": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.65,
+      0.27,
+      1.01
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "eb2943191a380e91",
+    "kind": "paragraph",
+    "png": "b39_p_disp_v.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b40_h_group": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.22
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "d2f9a6a0133bd3ca",
+    "kind": "heading",
+    "png": "b40_h_group.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b41_f_vg_box": {
+    "w_cells": 26,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 32.0,
+    "content_w_mm": 52.23,
+    "content_h_mm": 20.63,
+    "hash": "f228ef0984cbc75b",
+    "kind": "formula",
+    "png": "b41_f_vg_box.png",
+    "px_size": [
+      1654,
+      413
+    ]
+  },
+  "b42_p_vg1": {
+    "w_cells": 26,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      1.39
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.0,
+    "hash": "f96c63a8c201a2e6",
+    "kind": "paragraph",
+    "png": "b42_p_vg1.png",
+    "px_size": [
+      1654,
+      295
+    ]
+  },
+  "b43_p_vg2": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      1.43
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "6bfc502fe5fe90f8",
+    "kind": "paragraph",
+    "png": "b43_p_vg2.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b44_p_vg3": {
+    "w_cells": 26,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      1.06
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.5,
+    "hash": "75a6ccf519d4269d",
+    "kind": "paragraph",
+    "png": "b44_p_vg3.png",
+    "px_size": [
+      1654,
+      295
+    ]
+  },
+  "b45_p_vg4": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.83
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "e0ec6b66d876b6c0",
+    "kind": "paragraph",
+    "png": "b45_p_vg4.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b46_h5_interf": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.46
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 32.0,
+    "hash": "ee259c4428fcac80",
+    "kind": "heading",
+    "png": "b46_h5_interf.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b47_p_coh_def": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.31,
+      0.43,
+      1.47
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "63fd00351f056e2c",
+    "kind": "paragraph",
+    "png": "b47_p_coh_def.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b48_p_coh_waves": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.66,
+      0.61,
+      1.46
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "ecb690c7541d6436",
+    "kind": "paragraph",
+    "png": "b48_p_coh_waves.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b49a_p_x1": {
+    "w_cells": 14,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.09
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.0,
+    "hash": "f90724497277a614",
+    "kind": "paragraph",
+    "png": "b49a_p_x1.png",
+    "px_size": [
+      945,
+      236
+    ]
+  },
+  "b49b_p_x2": {
+    "w_cells": 12,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 29.0,
+    "hash": "f376ba209efd14a0",
+    "kind": "paragraph",
+    "png": "b49b_p_x2.png",
+    "px_size": [
+      827,
+      236
+    ]
+  },
+  "b50_p_tcos": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.17
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.0,
+    "hash": "5e032f6618dfccf1",
+    "kind": "paragraph",
+    "png": "b50_p_tcos.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b51_p_interf_intro": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      1.2,
+      1.58
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "20582ecc313f2deb",
+    "kind": "paragraph",
+    "png": "b51_p_interf_intro.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b52_diag_interference": {
+    "w_cells": 26,
+    "h_cells": 10,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "n_lines": 5,
+    "hash": "26d3386c24e65005",
+    "kind": "diagram",
+    "png": "b52_diag_interference.png",
+    "px_size": [
+      1654,
+      709
+    ]
+  },
+  "b53_p_standing_intro": {
+    "w_cells": 26,
+    "h_cells": 8,
+    "n_lines": 4,
+    "line_drifts_mm": [
+      0.62,
+      0.1,
+      0.03,
+      0.47
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "c1e296b07cea9325",
+    "kind": "paragraph",
+    "png": "b53_p_standing_intro.png",
+    "px_size": [
+      1654,
+      591
+    ]
+  },
+  "b54_diag_standing": {
+    "w_cells": 9,
+    "h_cells": 5,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "n_lines": 2,
+    "hash": "1d1c97f5f37a0726",
+    "kind": "diagram",
+    "png": "b54_diag_standing.png",
+    "px_size": [
+      650,
+      413
+    ]
+  },
+  "b55_p_xi1": {
+    "w_cells": 16,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.38
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.5,
+    "hash": "521f146e37cf1679",
+    "kind": "paragraph",
+    "png": "b55_p_xi1.png",
+    "px_size": [
+      1063,
+      236
+    ]
+  },
+  "b56_p_xi2": {
+    "w_cells": 16,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.25
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 28.5,
+    "hash": "5246adf05740d42a",
+    "kind": "paragraph",
+    "png": "b56_p_xi2.png",
+    "px_size": [
+      1063,
+      236
+    ]
+  },
+  "b57_f_xi_res": {
+    "w_cells": 26,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 32.0,
+    "content_w_mm": 72.3,
+    "content_h_mm": 20.63,
+    "hash": "2fe020034b43edaa",
+    "kind": "formula",
+    "png": "b57_f_xi_res.png",
+    "px_size": [
+      1654,
+      413
+    ]
+  },
+  "b58_p_amp_def": {
+    "w_cells": 26,
+    "h_cells": 3,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.21
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 27.0,
+    "hash": "e55928b4f54b1c66",
+    "kind": "paragraph",
+    "png": "b58_p_amp_def.png",
+    "px_size": [
+      1654,
+      295
+    ]
+  },
+  "b59_f_xpuch": {
+    "w_cells": 13,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 31.5,
+    "content_w_mm": 39.49,
+    "content_h_mm": 20.39,
+    "hash": "06f3ff42ad1d5908",
+    "kind": "formula",
+    "png": "b59_f_xpuch.png",
+    "px_size": [
+      886,
+      413
+    ]
+  },
+  "b59b_p_puch_note": {
+    "w_cells": 13,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.21,
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 27.0,
+    "hash": "cdabbcde281000de",
+    "kind": "paragraph",
+    "png": "b59b_p_puch_note.png",
+    "px_size": [
+      886,
+      354
+    ]
+  },
+  "b60_f_xuz": {
+    "w_cells": 15,
+    "h_cells": 5,
+    "n_lines": 1,
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 30.0,
+    "content_w_mm": 52.53,
+    "content_h_mm": 19.69,
+    "hash": "1094d1216c4adad4",
+    "kind": "formula",
+    "png": "b60_f_xuz.png",
+    "px_size": [
+      1004,
+      413
+    ]
+  },
+  "b60b_p_uz_note": {
+    "w_cells": 11,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.3,
+      0.0
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 27.0,
+    "hash": "e743173a36ec66b4",
+    "kind": "paragraph",
+    "png": "b60b_p_uz_note.png",
+    "px_size": [
+      768,
+      354
+    ]
+  },
+  "b07_p_long_p1": {
+    "w_cells": 26,
+    "h_cells": 6,
+    "n_lines": 3,
+    "line_drifts_mm": [
+      0.58,
+      1.2,
+      1.13
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "c896e9f503b12db6",
+    "kind": "paragraph",
+    "png": "b07_p_long_p1.png",
+    "px_size": [
+      1654,
+      472
+    ]
+  },
+  "b07_p_long_p2": {
+    "w_cells": 26,
+    "h_cells": 2,
+    "n_lines": 1,
+    "line_drifts_mm": [
+      0.13
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "4e165a111898a175",
+    "kind": "paragraph",
+    "png": "b07_p_long_p2.png",
+    "px_size": [
+      1654,
+      236
+    ]
+  },
+  "b53_p_standing_intro_p1": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.98,
+      0.63
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "ceb950f61b197252",
+    "kind": "paragraph",
+    "png": "b53_p_standing_intro_p1.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  },
+  "b53_p_standing_intro_p2": {
+    "w_cells": 26,
+    "h_cells": 4,
+    "n_lines": 2,
+    "line_drifts_mm": [
+      0.68,
+      1.4
+    ],
+    "anchor_px": [
+      59,
+      59
+    ],
+    "font_size_pt": 33.0,
+    "hash": "1c842ae6afb7e614",
+    "kind": "paragraph",
+    "png": "b53_p_standing_intro_p2.png",
+    "px_size": [
+      1654,
+      354
+    ]
+  }
+}
